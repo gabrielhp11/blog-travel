@@ -10,6 +10,7 @@ The independent Next.js affiliate system lives in [`affiliate-panel/`](affiliate
 
 - `index.html` is the publication home page. Its catalog is generated as static HTML from `assets/js/articles.js`; JavaScript only enhances the filters.
 - `guides/travel.html`, `guides/courses.html`, `guides/wellness.html` and `guides/europe.html` group published guides with topic- and audience-specific buying criteria and crawlable links. `/guides/europe-de` and `/guides/uk-ireland` are language- and destination-specific indexes linked from the Europe directory; they do not claim delivery in every country.
+- `/guides/supplement-library` is a focused English-language collection of five existing supplement guides. Its original editorial illustrations are clearly distinguished from official product images and labels.
 - `/guides/europe-esim` and `/guides/europa-esim` are equivalent English/German planning guides comparing Airalo, Holafly and existing roaming. Their reciprocal hreflang and visible language switch apply only to this translated pair. Edit the copy in `scripts/generate-planning-guides.js` and metadata in `scripts/site-data.js`; the build generates both pages and their directory links.
 - `docs/PRODUCTS.md` is the register of public guides and their editorial status.
 - `topics/` contains the individual product guides and offer-status pages.
@@ -32,6 +33,7 @@ The public catalog is maintained in `assets/js/articles.js`. Pages with unverifi
 - For supplements, use the current seller label as the source for ingredients and serving information. Avoid disease-treatment claims and advise readers to discuss suitability and interactions with a qualified health professional.
 - Use an accurate product image or no product image. Keep each page’s product-specific palette in its own stylesheet.
 - Original editorial illustrations may be used for digital services when clearly labelled. They must not imitate official product packaging, screenshots, or logos.
+- Editorial artwork in supplement guides is generic context only; it must not be presented as supplier packaging, an official label, ingredient evidence, or proof of health outcomes.
 - Offer pages should have at least three distinct, relevant images. Include alt text and dimensions; lazy-load supporting illustrations below the first viewport.
 - Open every product guide with a short, audience-specific explanation of what the item is and what it is offered for, plus a visible primary image. On mobile, show the image before purchase buttons and lengthy detail blocks. Keep at least two distinct supporting images in the article.
 - `content/product-openings.json` supplies the direct-purpose introductions. `scripts/prepare-product-heroes.js` builds the shared responsive opening before SEO metadata is generated. `assets/images/sources/manifest.json` records pinned supplier/context images, original URLs, dimensions and checksums. Keep editorial substitutions labelled; do not use earnings graphics as the opening product visual.
