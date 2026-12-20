@@ -1,0 +1,50 @@
+{
+  "pineal-guardian": {
+    "focus": "A liquid label with a large combined extract figure",
+    "analysis": "The reviewed panel gives a 2 mL serving and 30 servings per bottle. Its 1,202 mg figure covers the combined extract. Without individual amounts, a reader cannot compare the quantity of bacopa or ginkgo with a separately labelled product.",
+    "decision": "A second daily serving mentioned on the label would halve the number of days represented by a bottle. Ask a health professional about the full blend and check the current label before interpreting the bottle count as a supply period.",
+    "cost": "The recorded three-bottle price was $147, or $49 per bottle. The single bottle was $69 before the advertised $9.99 shipping. Compare the full delivered amount before choosing a larger pack."
+  },
+  "pineal-xt": {
+    "focus": "The Gold formula and its prominent iodine entry",
+    "analysis": "The reviewed Gold wrapper lists 420 µg of iodine, shown as 280% Daily Value, alongside individually listed botanical amounts. The percentage is a label reference and cannot establish personal suitability. Compare the exact Gold panel with any older XT listing.",
+    "decision": "Bring the iodine entry and a list of other supplements and medicines to a qualified health professional. The wrapper also identifies a facility handling several major allergens. Ask the supplier about cross-contact if relevant to you.",
+    "cost": "The recorded six-bottle card was $174, or $29 per bottle, with advertised free shipping. The single-bottle card showed $59 plus $9.99 shipping. Confirm taxes, delivery and the final total at checkout."
+  },
+  "claritox-pro": {
+    "focus": "What a named ingredient list leaves unanswered",
+    "analysis": "The supplier presentation names zinc, chromium, green tea and berberine among other ingredients. The reviewed material did not establish a complete quantitative panel. A list of names alone cannot establish the amount of any ingredient per serving.",
+    "decision": "Request the current Supplement Facts panel, serving size, other ingredients and warnings. A qualified professional can assess the exact formula alongside medicines and other supplements. Broad claims on the sales page do not establish a clinical outcome.",
+    "cost": "The recorded cards showed $69 for one bottle, $177 for three and $294 for six. The implied unit prices are $69, $59 and $49. Verify shipping, tax and return conditions before comparing these totals."
+  },
+  "nervogen-pro": {
+    "focus": "A botanical list with missing quantities",
+    "analysis": "The presentation names passionflower, Corydalis, California poppy, prickly pear and marshmallow root. The available material did not establish individual amounts or a complete serving panel. The sales wording also mentions hearing within a nerve-support presentation, which needs clarification.",
+    "decision": "Ask for a current label and written clarification of the intended product description. Review the exact formula with a qualified professional, especially when taking medicines. Persistent pain or nerve symptoms warrant professional assessment.",
+    "cost": "The recorded one-, three- and six-bottle totals were $69, $177 and $294. Ask when the return period starts and who pays postage. Save the written terms with the order confirmation."
+  },
+  "pineal-10x": {
+    "focus": "A combined blend and conflicting bundle totals",
+    "analysis": "The Gold panel lists vitamin B6, vitamin C and iodine separately, plus a 575 mg proprietary blend. The short sales summary names fewer components than the wrapper. Individual quantities within the blend were unavailable in the reviewed material.",
+    "decision": "Confirm the Gold version and ask a qualified professional to review the iodine and botanical ingredients. Claims about manifestation or medical outcomes have no independent confirmation in this guide.",
+    "cost": "Two sections displayed different totals for the same bundles. Three bottles appeared at $147 and $177, while six appeared at $234 and $294. Resolve the discrepancy in the final checkout before paying."
+  },
+  "denticore": {
+    "focus": "A dental-marketed supplement with important label exclusions",
+    "analysis": "The wrapper lists calcium, iodine, copper and chromium individually, alongside a 120 mg proprietary blend. The blend names several components without separate amounts. The reviewed wrapper excludes people under 18 and people who are pregnant or nursing, despite broader FAQ wording.",
+    "decision": "Check the current wrapper and discuss suitability with a qualified professional. Dental symptoms need a dental assessment. This guide establishes no treatment effect for gum disease or other dental conditions.",
+    "cost": "The reviewed wrapper showed 30 tablets. Reliable current bundle prices were unavailable in the sales material. Ask for the complete order quote and separate the cost of the physical product from advertised digital bonuses."
+  },
+  "vertigenics": {
+    "focus": "A label discrepancy worth resolving before ordering",
+    "analysis": "The reviewed wrapper names Banaba, while the sales list says Banana Leaf. Those names refer to different plants. The panel also lists berberine HCl and a combined 112 mg blend without separate quantities for each blend component.",
+    "decision": "Ask the seller to reconcile the ingredient names and provide the current panel. The wrapper lists a gelatin capsule, which may matter for dietary preferences. A professional can review the formula for potential interactions.",
+    "cost": "The reviewed single bottle contained 60 capsules for 30 listed servings. Confirm current prices for each bundle and compare the delivered total. Advertised bonuses do not establish effectiveness."
+  },
+  "synaptigen": {
+    "focus": "Probiotic counts and differing serving directions",
+    "analysis": "The reviewed panel describes a 20 mg probiotic blend with 3.5 billion CFU at manufacture. That timing matters because the statement does not establish the count at expiry. Streptococcus salivarius appears separately without a separate CFU amount.",
+    "decision": "The FAQ described one tablet daily while the wrapper allowed one or two. Ask the supplier to reconcile the directions and clarify storage and expiry information. Discuss the exact product with a qualified professional before use.",
+    "cost": "The recorded bundles contained 60, 90 or 180 tablets. Confirm the current price and billing terms. Tablet counts alone cannot establish a supply duration while the directions differ."
+  }
+}

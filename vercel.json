@@ -1236,6 +1236,86 @@
       "source": "/nerve-soothe.html",
       "destination": "/topics/wellness/nutrition/nerve-soothe",
       "permanent": true
+    },
+    {
+      "source": "/pineal-guardian-v2",
+      "destination": "/topics/wellness/brain-health/pineal-guardian-v2",
+      "permanent": true
+    },
+    {
+      "source": "/pineal-guardian-v2.html",
+      "destination": "/topics/wellness/brain-health/pineal-guardian-v2",
+      "permanent": true
+    },
+    {
+      "source": "/pineal-xt-v2",
+      "destination": "/topics/wellness/nutrition/pineal-xt-v2",
+      "permanent": true
+    },
+    {
+      "source": "/pineal-xt-v2.html",
+      "destination": "/topics/wellness/nutrition/pineal-xt-v2",
+      "permanent": true
+    },
+    {
+      "source": "/claritox-pro-v2",
+      "destination": "/topics/wellness/brain-health/claritox-pro-v2",
+      "permanent": true
+    },
+    {
+      "source": "/claritox-pro-v2.html",
+      "destination": "/topics/wellness/brain-health/claritox-pro-v2",
+      "permanent": true
+    },
+    {
+      "source": "/nervogen-pro-v2",
+      "destination": "/topics/wellness/nutrition/nervogen-pro-v2",
+      "permanent": true
+    },
+    {
+      "source": "/nervogen-pro-v2.html",
+      "destination": "/topics/wellness/nutrition/nervogen-pro-v2",
+      "permanent": true
+    },
+    {
+      "source": "/pineal-10x-v2",
+      "destination": "/topics/wellness/nutrition/pineal-10x-v2",
+      "permanent": true
+    },
+    {
+      "source": "/pineal-10x-v2.html",
+      "destination": "/topics/wellness/nutrition/pineal-10x-v2",
+      "permanent": true
+    },
+    {
+      "source": "/denticore-v2",
+      "destination": "/topics/wellness/nutrition/denticore-v2",
+      "permanent": true
+    },
+    {
+      "source": "/denticore-v2.html",
+      "destination": "/topics/wellness/nutrition/denticore-v2",
+      "permanent": true
+    },
+    {
+      "source": "/vertigenics-v2",
+      "destination": "/topics/wellness/brain-health/vertigenics-v2",
+      "permanent": true
+    },
+    {
+      "source": "/vertigenics-v2.html",
+      "destination": "/topics/wellness/brain-health/vertigenics-v2",
+      "permanent": true
+    },
+    {
+      "source": "/synaptigen-v2",
+      "destination": "/topics/wellness/brain-health/synaptigen-v2",
+      "permanent": true
+    },
+    {
+      "source": "/synaptigen-v2.html",
+      "destination": "/topics/wellness/brain-health/synaptigen-v2",
+      "permanent": true
     }
   ],
   "headers": [

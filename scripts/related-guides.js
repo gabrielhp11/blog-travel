@@ -5,7 +5,7 @@ function sourceIds(article) {
 
 function relatedGuides(article, guides, {hubFor, localeOf}, limit = 3) {
   const language = localeOf(article).split('-')[0];
-  const siblings = guides.filter(item => hubFor(item) === hubFor(article) && localeOf(item).split('-')[0] === language)
+  const siblings = guides.filter(item => hubFor(item) === hubFor(article) && localeOf(item).split('-')[0] === language && (String(article.id).endsWith('-v2') || !String(item.id).endsWith('-v2')))
     .sort((a, b) => a.reviewUrl.localeCompare(b.reviewUrl, 'en'));
   const start = siblings.indexOf(article);
   // Rotate equally relevant neighbours rather than sending every page to the
