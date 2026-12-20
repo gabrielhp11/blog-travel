@@ -44,6 +44,8 @@ for (const hub of hubs) {
   const url = siteUrl + cleanPath(hub.file);
   const lang = hub.lang || 'en';
   const image = hub.image || (hub.key === 'travel' ? 'airalo.png' : hub.key === 'wellness' ? 'advanced-amino-formula.jpg' : 'coursera-plus.png');
+  const imageUrl = hub.imagePath ? `/${hub.imagePath}` : `/assets/images/products/${image}`;
+  const parentHub = hub.parent ? hubs.find(item => item.key === hub.parent) : null;
   const supplementTopicLinks = [];
   const groups = hub.groups.map(([title, intro, keys]) => {
     const group = articles.filter(article => keys.includes(groupKey(hub, article)));
@@ -60,7 +62,7 @@ for (const hub of hubs) {
   const assigned = new Set(hub.groups.flatMap(group => group[2]));
   if (articles.some(article => !assigned.has(groupKey(hub, article)))) throw new Error(`Unassigned guide in ${hub.key}`);
   const crumbs = [{'@type': 'ListItem', position: 1, name: lang.startsWith('de') ? 'Startseite' : 'Home', item: `${siteUrl}/`}];
-  if (hub.nav === false) crumbs.push({'@type': 'ListItem', position: 2, name: 'Europe', item: `${siteUrl}/guides/europe`});
+  if (parentHub) crumbs.push({'@type': 'ListItem', position: 2, name: parentHub.label, item: siteUrl + cleanPath(parentHub.file)});
   crumbs.push({'@type': 'ListItem', position: crumbs.length + 1, name: hub.label, item: url});
   const graph = [
     {'@type': 'CollectionPage', name: hub.title, description: hub.description, url, inLanguage: lang, isPartOf: {'@id': `${siteUrl}/#website`}, mainEntity: itemList(articles)},
@@ -71,10 +73,21 @@ for (const hub of hubs) {
   let intro = '';
   if (hub.key === 'wellness') {
     supplementTopicLinks.push(renderSupplementTopicLink('Compare labels', '/guides/supplement-comparisons', 'labels'));
-    intro = `<nav class="supplement-topics" aria-labelledby="supplement-topics">
+    intro = `<section class="supplement-library-spotlight" aria-labelledby="supplement-library-spotlight">
+      <div><p class="eyebrow">Focused English-language collection</p><h2 id="supplement-library-spotlight">Explore the supplement library</h2><p>Start with five source-based product guides covering label transparency, product formats, seller claims and purchase checks.</p></div>
+      <a class="btn btn-primary" href="/guides/supplement-library">Browse the supplement library <span aria-hidden="true">&#8594;</span></a>
+    </section>
+    <nav class="supplement-topics" aria-labelledby="supplement-topics">
       <h2 id="supplement-topics">Browse by topic</h2>
       <div class="supplement-topic-links">${supplementTopicLinks.join('\n        ')}</div>
     </nav>`;
+  }
+  if (hub.key === 'supplement-library') {
+    intro = `<section class="supplement-library-intro" aria-labelledby="library-approach">
+      <div class="supplement-library-copy"><p class="eyebrow">Independent supplement information library</p><h2 id="library-approach">Read the label. Check the offer. Keep claims in context.</h2><p>These guides bring together seller-published product details and practical questions to verify. They are designed to help readers compare what is disclosed, what remains unclear and what to confirm before purchase.</p><ul><li>Check ingredient names, exact amounts, serving directions and warnings.</li><li>Separate visible label information from promotional language and product outcomes.</li><li>Confirm shipping, total cost and return terms in the current seller checkout.</li></ul></div>
+      <figure><img src="/assets/images/editorial/supplement-library-hero.png" alt="Editorial still life of a blank supplement facts sheet, water glass, notebook, botanical sprig and measuring scoop" width="1248" height="832" loading="eager" decoding="async" fetchpriority="high"><figcaption>Editorial illustration by PokiSky; the blank sheet is not a supplier label or product image.</figcaption></figure>
+    </section>
+    <section class="guide-group supplement-library-method" aria-labelledby="library-limits"><h2 id="library-limits">What this library can—and cannot—tell you</h2><p>Product pages attribute ingredient and offer statements to their sellers and flag gaps where information is not clearly available. They are not laboratory analyses, clinical trials, medical advice or a guarantee that a product is suitable for an individual. Speak with a qualified health professional about personal suitability and possible interactions.</p><p>Some product links are affiliate links. If a reader buys through one, PokiSky may earn a commission at no extra cost to the reader. See our <a class="text-link" href="/affiliate-disclosure">editorial standards and affiliate disclosure</a>.</p></section>`;
   }
   if (hub.key === 'europe') {
     intro = `<section class="guide-group" aria-labelledby="europe-checklist"><h2 id="europe-checklist">Before buying from Europe</h2><p class="section-intro">Europe includes different countries, currencies and purchase conditions. This directory groups guides by intended audience; it does not establish that every supplier accepts orders in every country.</p><ul><li><strong>Language:</strong> check the course audio, subtitles, software interface and support language separately from the language of our guide.</li><li><strong>Currency and total:</strong> confirm the checkout currency, applicable taxes, card conversion charges and whether the amount is a one-time payment or a renewing subscription.</li><li><strong>Country and access:</strong> check your billing country, delivery destination, software requirements and licences. UK and EU terms may differ.</li><li><strong>Purchase conditions:</strong> read the seller’s current cancellation, refund, digital-access and support terms before paying. Save the order description and applicable conditions.</li></ul><p class="hub-jump"><a class="text-link" href="#english-guides">English guides</a><a class="text-link" href="#german-guides" lang="de">Ratgeber auf Deutsch</a><a class="text-link" href="/guides/europe-de" lang="de">Deutsch-Verzeichnis</a><a class="text-link" href="/guides/uk-ireland">UK &amp; Ireland directory</a></p></section>`;
@@ -96,21 +109,21 @@ for (const hub of hubs) {
   <link rel="canonical" href="${url}" /><meta property="og:type" content="website" />
   <meta property="og:site_name" content="PokiSky" /><meta property="og:locale" content="${ogLocaleOf(lang)}" />
   <meta property="og:title" content="${esc(hub.title)}" /><meta property="og:description" content="${esc(hub.description)}" /><meta property="og:url" content="${url}" />
-  <meta property="og:image" content="${siteUrl}/assets/images/products/${image}" />
+  <meta property="og:image" content="${siteUrl}${imageUrl}" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />${hub.key === 'supplement-library' ? '\n  <link rel="stylesheet" href="/assets/css/supplement-library.css" />' : ''}
   ${jsonLd({'@context': 'https://schema.org', '@graph': graph})}
 </head><body class="guide-index">
   <a class="skip-link" href="#main-content">${lang.startsWith('de') ? 'Zum Inhalt' : 'Skip to content'}</a>
-  <header class="topbar"><div class="container nav"><a href="/" class="brand"><span class="brand-mark" aria-hidden="true">P</span><span>PokiSky</span></a><nav class="nav-links" aria-label="${lang.startsWith('de') ? 'Hauptnavigation' : 'Main navigation'}">${navHubs.map(item => `<a href="${cleanPath(item.file)}"${item === hub || (hub.nav === false && item.key === 'europe') ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`).join('')}</nav></div></header>
+  <header class="topbar"><div class="container nav"><a href="/" class="brand"><span class="brand-mark" aria-hidden="true">P</span><span>PokiSky</span></a><nav class="nav-links" aria-label="${lang.startsWith('de') ? 'Hauptnavigation' : 'Main navigation'}">${navHubs.map(item => `<a href="${cleanPath(item.file)}"${item === hub || item === parentHub ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`).join('')}</nav></div></header>
   <main id="main-content" class="container guide-directory">
-    <nav class="directory-breadcrumb" aria-label="${lang.startsWith('de') ? 'Brotkrümelnavigation' : 'Breadcrumb'}"><a href="/">${lang.startsWith('de') ? 'Startseite' : 'Home'}</a><span aria-hidden="true">/</span>${hub.nav === false ? `<a href="/guides/europe">Europe</a><span aria-hidden="true">/</span>` : ''}<span>${esc(hub.label)}</span></nav>
+    <nav class="directory-breadcrumb" aria-label="${lang.startsWith('de') ? 'Brotkrümelnavigation' : 'Breadcrumb'}"><a href="/">${lang.startsWith('de') ? 'Startseite' : 'Home'}</a><span aria-hidden="true">/</span>${parentHub ? `<a href="${cleanPath(parentHub.file)}">${esc(parentHub.label)}</a><span aria-hidden="true">/</span>` : ''}<span>${esc(hub.label)}</span></nav>
     <div class="directory-heading"><p class="eyebrow">${lang.startsWith('de') ? 'PokiSky-Ratgeber' : 'PokiSky buyer guides'}</p><h1>${esc(hub.title)}</h1><p class="lead">${esc(hub.description)}</p><a class="text-link" href="/affiliate-disclosure">${lang.startsWith('de') ? 'Redaktionsstandards und Affiliate-Hinweis' : 'Editorial standards &amp; affiliate disclosure'}</a></div>
     ${intro}
     ${renderPlanningLinks(hub.key, lang)}
     ${bodyGroups}
     ${renderFaqs(hub.faqs, faqHeading, faqIntro)}
-    <nav class="directory-links" aria-label="${lang.startsWith('de') ? 'Weitere Themen' : 'More guide topics'}">${hubs.filter(item => item !== hub).map(item => `<a href="${cleanPath(item.file)}"${item.lang?.startsWith('de') ? ' lang="de"' : ''}>${esc(item.label)} &#8594;</a>`).join('')}</nav>
+    <nav class="directory-links" aria-label="${lang.startsWith('de') ? 'Weitere Themen' : 'More guide topics'}">${hubs.filter(item => item !== hub && (item.key !== 'supplement-library' || hub.key === 'wellness')).map(item => `<a href="${cleanPath(item.file)}"${item.lang?.startsWith('de') ? ' lang="de"' : ''}>${esc(item.label)} &#8594;</a>`).join('')}</nav>
   </main>
   <footer class="footer"><div class="container footer-inner"><span>PokiSky</span><a href="/affiliate-disclosure">${lang.startsWith('de') ? 'Redaktionsstandards und Hinweis' : 'Editorial standards &amp; disclosure'}</a></div></footer>
 </body></html>\n`.replace(/[ \t]+$/gm, ''));

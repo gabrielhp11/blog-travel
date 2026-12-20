@@ -1,5 +1,9 @@
 # Guias públicos da PokiSky
 
+## Biblioteca de suplementos em inglês — 9/12/2026
+
+A página [Supplement library](../guides/supplement-library.html) reúne os guias já existentes de Advanced Memory Formula, KetoSana, Prime Perform Pro, Advanced Collagen Plus e VigorSana. As dez novas artes de apoio para os produtos e a imagem de apresentação são ilustrações editoriais, não fotos oficiais, rótulos, comprovação de ingredientes ou resultados. Os guias mantêm seus links, avisos e datas originais de consulta às fontes.
+
 ## Dez suplementos da Digistore24 — entrega de 01/11/2026
 
 Novos guias de QBX Chlorella, QBX Kräuteressenz, DigestiStart, PrimeBiome, FemiCore, Menovelle, MindSilence, RhythmONE, Primal Force Focus IQ e TonicGreens. Fontes e rótulos consultados em 31/10; oito páginas em inglês e duas em alemão, trinta imagens oficiais, catálogo e sitemap atualizados. Links oficiais sem rastreamento; nenhuma nova afiliação ou comissão foi confirmada. Divergências de rótulo, assinatura, frete e devolução estão explicitadas por produto. Lista, URLs e IDs: [registro do lote](digistore-2026-10-31/DELIVERY.md).

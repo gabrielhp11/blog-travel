@@ -77,6 +77,35 @@ const hubs = [
       ['Hair', 'Check ingredients, serving information and billing terms for hair supplements.', ['hair']]
   ]}
 ];
+const supplementLibraryGuidePaths = new Set([
+  'topics/wellness/brain-health/advanced-memory-formula.html',
+  'topics/wellness/gut-health/ketosana.html',
+  'topics/wellness/mens-health/prime-perform-pro.html',
+  'topics/wellness/longevity/collagen.html',
+  'topics/wellness/longevity/vigorsana.html'
+]);
+hubs.push({
+  key: 'supplement-library',
+  file: 'guides/supplement-library.html',
+  title: 'Supplement library: five source-based product guides',
+  label: 'Supplement library',
+  description: 'A focused English-language supplement library with five source-based product guides. Compare formats, label disclosures, seller claims and purchase terms without treating marketing as evidence.',
+  lang: 'en',
+  nav: false,
+  parent: 'wellness',
+  imagePath: 'assets/images/editorial/supplement-library-hero.png',
+  topics: [],
+  select: article => supplementLibraryGuidePaths.has(article.reviewUrl),
+  groupBy: 'topic',
+  groups: [
+    ['Five product guides', 'Each guide keeps supplier statements separate from independent evidence and highlights information to verify before purchase.', ['wellness']]
+  ],
+  faqs: [
+    {q: 'Are these product trials or medical recommendations?', a: 'No. The guides summarise publicly available seller information and buying considerations. PokiSky has not independently tested these finished products or established their health effects.'},
+    {q: 'Where should I verify ingredients and serving directions?', a: 'Use the current complete product label and seller checkout. Product details, shipping, prices and return terms may change.'},
+    {q: 'Do the illustrations show official product labels?', a: 'No. The new illustrations are editorial artwork created for this library. They are not product packaging, supplier labels or evidence of product contents.'}
+  ]
+});
 hubs.push({
   key: 'europe',
   file: 'guides/europe.html',
@@ -107,6 +136,7 @@ hubs.push({
   label: 'Deutsch',
   lang: 'de',
   nav: false,
+  parent: 'europe',
   image: 'excel-paket.svg',
   description: 'Deutschsprachige PokiSky-Ratgeber zu Kursen und Software. Prüfen Sie Unterrichtssprache, Währung, Steuern, Lizenz und die aktuellen Kaufbedingungen des Anbieters.',
   topics: [],
@@ -128,6 +158,7 @@ hubs.push({
   label: 'UK & Ireland',
   lang: 'en-GB',
   nav: false,
+  parent: 'europe',
   image: 'advanced-amino-formula.jpg',
   description: 'English supplement buying guides for UK and Ireland readers. Compare labels, pack sizes and inspected shipping notes; confirm the live checkout for your address.',
   topics: [],

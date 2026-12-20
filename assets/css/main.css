@@ -179,6 +179,10 @@ h1 em { color: var(--accent); font-style: normal; }
 .guide-group { margin-block: 48px; }
 .guide-group h2 { font-size: 1.7rem; }
 .guide-group > p { max-width: 75ch; }
+.supplement-library-spotlight { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-block: 28px 34px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.supplement-library-spotlight h2 { margin-bottom: 8px; font-size: 1.35rem; }
+.supplement-library-spotlight p { max-width: 70ch; margin-bottom: 0; color: var(--muted); font-size: .9rem; }
+.supplement-library-spotlight .btn { flex: 0 0 auto; }
 .supplement-topics { padding-block: 20px 24px; border-block: 1px solid var(--line); }
 .supplement-topics h2 { margin-bottom: 18px; font-size: 1.25rem; }
 .supplement-topic-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(82px, 1fr)); gap: 16px 10px; }
@@ -203,6 +207,7 @@ h1 em { color: var(--accent); font-style: normal; }
 .post-footer .btn { min-height: 38px; height: auto; padding-block: 8px; text-align: center; }
 @media (max-width: 640px) {
   .directory-heading h1 { font-size: 2rem; }
+  .supplement-library-spotlight { align-items: flex-start; flex-direction: column; padding: 19px; }
   .supplement-topic-heading h2, .supplement-topics h2 { scroll-margin-top: 32px; }
   .guide-index .nav { flex-wrap: wrap; gap: 12px; padding-block: 12px; }
   .guide-index .nav-links { flex-wrap: wrap; }
