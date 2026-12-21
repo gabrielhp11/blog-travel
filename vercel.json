@@ -1336,6 +1336,16 @@
       "source": "/celluhair-spray.html",
       "destination": "/topics/wellness/hair/celluhair-spray",
       "permanent": true
+    },
+    {
+      "source": "/peakpeacesana",
+      "destination": "/topics/wellness/brain-health/peakpeacesana",
+      "permanent": true
+    },
+    {
+      "source": "/peakpeacesana.html",
+      "destination": "/topics/wellness/brain-health/peakpeacesana",
+      "permanent": true
     }
   ],
   "headers": [

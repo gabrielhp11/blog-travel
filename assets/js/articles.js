@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10992,
+  "topic": "wellness",
+  "subtopic": "brain-health",
+  "locale": "en-GB",
+  "market": "Europe; confirm delivery and VAT at checkout",
+  "category": "Cognitive and daily routine",
+  "audience": "Adults comparing morning and evening supplements",
+  "title": "PeakPeaceSana: Morning & Evening Formulas, Prices and Label Guide",
+  "summary": "PeakPeaceSana pairs CogniPeakSana and CogniPeaceSana, two food supplements marketed for a morning and evening routine. Compare both labels, safety considerations and bundle prices before deciding whether to order.",
+  "highlights": [
+    "Two distinct 30-capsule bottles",
+    "Compare 2, 4, 6 and 12 bottles",
+    "Review combined B6 and zinc"
+  ],
+  "service": "Two-formula food supplement",
+  "ctaText": "Check current PeakPeaceSana offer",
+  "reviewUrl": "topics/wellness/brain-health/peakpeacesana.html",
+  "bookingUrl": "/topics/wellness/brain-health/peakpeacesana",
+  "imageUrl": "assets/images/sources/peakpeacesana-dual.webp",
+  "imageAlt": "CogniPeakSana and CogniPeaceSana supplier artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Digistore24",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10991,
   "topic": "wellness",
   "subtopic": "hair",

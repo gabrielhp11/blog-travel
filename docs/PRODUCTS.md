@@ -822,3 +822,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [ThyraFemme Balance: Ingredients, Prices & Buying Guide](/topics/wellness/womens-health/thyrafemme-balance) · en-US · User-provided affiliate link; seller artwork and offer reviewed 23 November 2026.
 
 - [CelluHair Spray: Ingredients, Price & Buying Guide](/topics/wellness/hair/celluhair-spray) · en-US · User-provided affiliate link; label and offer reviewed 23 November 2026.
+
+- [PeakPeaceSana: Morning & Evening Formulas, Prices and Label Guide](/topics/wellness/brain-health/peakpeacesana) · en-GB · User-provided affiliate link; supplier labels and offer reviewed 23 November 2026.

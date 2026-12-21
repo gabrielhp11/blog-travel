@@ -3075,5 +3075,72 @@
       "topics/wellness/hair/celluhair-spray.html"
     ],
     "note": "Rendered from the supplier PDF at 1400 pixels wide."
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6ad3da3dcd7225ed37b6b364.webp",
+    "path": "/assets/images/sources/peakpeacesana-dual.webp",
+    "width": 900,
+    "height": 926,
+    "sha256": "15e46f464f9d8c7d00f7a0aff7e309cd3ab13b4281cfa919586b60b101855762",
+    "bytes": 100372,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/brain-health/peakpeacesana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6ad3da3d3cacdd911792823f.webp",
+    "path": "/assets/images/sources/peakpeacesana-morning.webp",
+    "width": 360,
+    "height": 670,
+    "sha256": "093d106497f0ec2fc0da9cb566092a7656577870509909b78678d58b792e15fd",
+    "bytes": 33114,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/brain-health/peakpeacesana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6ad3da3ecd7225ed37b6b39f.webp",
+    "path": "/assets/images/sources/peakpeacesana-evening.webp",
+    "width": 360,
+    "height": 670,
+    "sha256": "47ac7ddc29423dada1590715f90728a28c6fccf8b40fae48a1c153c9505d662a",
+    "bytes": 31584,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/brain-health/peakpeacesana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/d2b55197-f46c-448e-9c09-134010563f34.pdf",
+    "path": "/assets/images/sources/peakpeacesana-morning-label.png",
+    "width": 1600,
+    "height": 625,
+    "sha256": "93a3c44d5b79f308d05fedcd3133af37006377c69d7369289a59ca1f307257a0",
+    "bytes": 389969,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/brain-health/peakpeacesana.html"
+    ],
+    "note": "Rendered from supplier PDF, morning label."
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/d2b55197-f46c-448e-9c09-134010563f34.pdf",
+    "path": "/assets/images/sources/peakpeacesana-evening-label.png",
+    "width": 1600,
+    "height": 625,
+    "sha256": "9016af4ebcf03b2349fb62431fb311f4f5047d1ddc451a8bc7e19eecd14b3b95",
+    "bytes": 383409,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/brain-health/peakpeacesana.html"
+    ],
+    "note": "Rendered from supplier PDF, evening label."
   }
 ]
