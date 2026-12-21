@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10991,
+  "topic": "wellness",
+  "subtopic": "hair",
+  "locale": "en-US",
+  "market": "United States; confirm shipping at checkout",
+  "category": "Hair and scalp care",
+  "audience": "Adults comparing topical hair care products",
+  "title": "CelluHair Spray: Ingredients, Price & Buying Guide",
+  "summary": "CelluHair is a topical hair and scalp spray marketed for fuller-looking hair. Review the published label, application directions, evidence and package prices before deciding whether to order.",
+  "highlights": [
+    "60 mL bottle label",
+    "Compare 1, 2 and 4 packages",
+    "Review patch-test guidance"
+  ],
+  "service": "Topical hair spray",
+  "ctaText": "Check current CelluHair offer",
+  "reviewUrl": "topics/wellness/hair/celluhair-spray.html",
+  "bookingUrl": "/topics/wellness/hair/celluhair-spray",
+  "imageUrl": "assets/images/sources/celluhair-HairSpray_1.avif",
+  "imageAlt": "CelluHair Spray seller product artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Digistore24",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10990,
   "topic": "wellness",
   "subtopic": "womens-health",

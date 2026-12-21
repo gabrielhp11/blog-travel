@@ -1326,6 +1326,16 @@
       "source": "/thyrafemme-balance.html",
       "destination": "/topics/wellness/womens-health/thyrafemme-balance",
       "permanent": true
+    },
+    {
+      "source": "/celluhair-spray",
+      "destination": "/topics/wellness/hair/celluhair-spray",
+      "permanent": true
+    },
+    {
+      "source": "/celluhair-spray.html",
+      "destination": "/topics/wellness/hair/celluhair-spray",
+      "permanent": true
     }
   ],
   "headers": [
