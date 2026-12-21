@@ -3221,5 +3221,96 @@
       "topics/wellness/longevity/vigorsana.html"
     ],
     "note": "Rendered from French supplier label PDF."
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/brand/Nail-Refresh-Label-with-Bottle.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-label.png",
+    "width": 1213,
+    "height": 613,
+    "sha256": "e3d16fb57592664a3116664666f197ce17a70d6bdff3a2cef0dacef44943705c",
+    "bytes": 91063,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/brand/Nail-Refresh-Label.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-label-detail.png",
+    "width": 1213,
+    "height": 613,
+    "sha256": "b4a6ce3df2f15339bd8760f02fb549d166a2865204c421601889325c2786d911",
+    "bytes": 46848,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/brand/Australian-Tea-Tree-01v2.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-tea-tree.png",
+    "width": 640,
+    "height": 387,
+    "sha256": "991842022dc3f673ef5ce05dbb308030c7573a3fb80a8b78d6a950a7d65bb5d7",
+    "bytes": 103582,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/brand/Sweet-Almond-Oil-Jojoba-Oil-01.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-oils.png",
+    "width": 640,
+    "height": 387,
+    "sha256": "50682685b8f9ddec24a94a58ffb68bf81c1ede796fb2cd4ec181f25459ad0f12",
+    "bytes": 64904,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/products/Nail-Refresh-Oil-3-Bottles-Add-To-Cart-Desktop-with-iPad.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-pack.png",
+    "width": 340,
+    "height": 704,
+    "sha256": "d00d1e1c45ccac9162f38406ade289077a599496b3d1669ec59eedc42e7fcba4",
+    "bytes": 47317,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/products/Nail-Refresh-Oil-2-Bottles-Add-To-Cart-Desktop-138.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-2.png",
+    "width": 340,
+    "height": 704,
+    "sha256": "43df645ca0fc083a9fcb8f53b42a2ae38dbd7f802b850f10dcf82200b234e2be",
+    "bytes": 37560,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://secure.nailrefresh.com/images/products/Nail-Refresh-Oil-6-Bottles-Add-To-Cart-Desktop-with-iPad.png",
+    "usedBy": [
+      "topics/wellness/nutrition/nailrefresh.html"
+    ],
+    "path": "/assets/images/sources/nailrefresh-6.png",
+    "width": 340,
+    "height": 708,
+    "sha256": "96565902ea91649216c04cda59f90470ec389a65fca5d525fc1a1ecd145f3bcd",
+    "bytes": 60265,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]

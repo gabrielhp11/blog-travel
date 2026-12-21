@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10994,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "USD seller offer; confirm delivery at checkout",
+  "category": "Topical nail care",
+  "audience": "Adults comparing topical nail care products",
+  "title": "Nail Refresh: Ingredients, Prices and Safety Guide",
+  "summary": "Nail Refresh is a topical foot and nail oil with plant oils, aloe and menthol. Explore the published ingredient list, application warnings and bundle prices before deciding whether to order.",
+  "highlights": [
+    "30 mL topical oil",
+    "13 listed ingredient entries",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Topical nail oil",
+  "ctaText": "View current Nail Refresh offer",
+  "reviewUrl": "topics/wellness/nutrition/nailrefresh.html",
+  "bookingUrl": "https://secure.nailrefresh.com/index-bp-ds#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/nailrefresh-label.png",
+  "imageAlt": "Nail Refresh bottle and published label",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10993,
   "topic": "wellness",
   "subtopic": "gut-health",

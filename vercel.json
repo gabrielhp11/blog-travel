@@ -1366,6 +1366,16 @@
       "source": "/vigorsana.html",
       "destination": "/topics/wellness/longevity/vigorsana",
       "permanent": true
+    },
+    {
+      "source": "/nailrefresh",
+      "destination": "/topics/wellness/nutrition/nailrefresh",
+      "permanent": true
+    },
+    {
+      "source": "/nailrefresh.html",
+      "destination": "/topics/wellness/nutrition/nailrefresh",
+      "permanent": true
     }
   ],
   "headers": [
