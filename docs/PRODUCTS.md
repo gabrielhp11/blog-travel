@@ -828,3 +828,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [Villora: Ingredients, Bundle Prices and Label Guide](/topics/wellness/gut-health/villora) · en-US · User-provided affiliate link; label and offer reviewed 23 November 2026.
 
 - [Nail Refresh: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/nailrefresh) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.
+
+- [WeGoSlim: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/wegoslim) · en-US · User-provided affiliate link; seller offer and published label reviewed 23 November 2026.

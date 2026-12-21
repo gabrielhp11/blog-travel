@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10995,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "USD seller offer; confirm delivery at checkout",
+  "category": "Weight management",
+  "audience": "Adults comparing botanical supplements",
+  "title": "WeGoSlim: Ingredients, Prices and Safety Guide",
+  "summary": "WeGoSlim is a capsule supplement marketed for weight management. Review its 800 mg botanical blend, safety considerations and package prices before deciding whether to order.",
+  "highlights": [
+    "800 mg proprietary blend",
+    "60 capsules per bottle",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current WeGoSlim offer",
+  "reviewUrl": "topics/wellness/nutrition/wegoslim.html",
+  "bookingUrl": "https://www.thewegoslim.com/#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/wegoslim-bottle.png",
+  "imageAlt": "WeGoSlim 60-capsule bottles",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Digistore24",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10994,
   "topic": "wellness",
   "subtopic": "nutrition",

@@ -1376,6 +1376,16 @@
       "source": "/nailrefresh.html",
       "destination": "/topics/wellness/nutrition/nailrefresh",
       "permanent": true
+    },
+    {
+      "source": "/wegoslim",
+      "destination": "/topics/wellness/nutrition/wegoslim",
+      "permanent": true
+    },
+    {
+      "source": "/wegoslim.html",
+      "destination": "/topics/wellness/nutrition/wegoslim",
+      "permanent": true
     }
   ],
   "headers": [

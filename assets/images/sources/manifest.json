@@ -3312,5 +3312,83 @@
     "bytes": 60265,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://cdn.elasticfunnels.io/296/assets/media/22-removebg-preview.png",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-bottle.png",
+    "width": 612,
+    "height": 408,
+    "sha256": "0782ac7ede2b99d9da598f938c1db26a055d963b1426a06d70faac7f854756e2",
+    "bytes": 146691,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://savermap.com/wp-content/uploads/2026/11/wegoslim-label.webp",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-label.webp",
+    "width": 1600,
+    "height": 577,
+    "sha256": "a67607113bb2a9d62f3182312afe270a3f7d199112bcfd1686c8a5f4cfdb4e51",
+    "bytes": 172204,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://cdn.elasticfunnels.io/296/assets/media/Olive%20Leaf%20Extract%202.png",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-olive.png",
+    "width": 1402,
+    "height": 1122,
+    "sha256": "7a4c87ed88e19ed9ba22bd445db640b05000a4a9545b20619c13e8830875efc7",
+    "bytes": 2063688,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://cdn.elasticfunnels.io/296/assets/media/2.png",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-2.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "df59ae0fa8c19aee75bd6345659ffcbf71101673eb0e0324a33f44a7361bb9ea",
+    "bytes": 884677,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://cdn.elasticfunnels.io/296/assets/media/3.png",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-3.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b697e8c8899a0af53e1b328a69e87e9ab9d9fa7a09d309cf789b6706ffa9240d",
+    "bytes": 1356197,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://cdn.elasticfunnels.io/296/assets/media/WeGoSlim%206%20bottle+ebooks.png",
+    "usedBy": [
+      "topics/wellness/nutrition/wegoslim.html"
+    ],
+    "path": "/assets/images/sources/wegoslim-6.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "39d89f073ce465bc777985aef21bf682385de51157042ef3e434d61548693768",
+    "bytes": 1030979,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]
