@@ -818,3 +818,5 @@ These compare existing registered guides; no new affiliation or product testing 
 - [Nerve Soothe](https://blog-travel-eight.vercel.app/topics/wellness/nutrition/nerve-soothe) — accepted Digistore24 partnership; three pinned supplier images.
 
 See [source review, account status and validation](digistore-2026-11-05/DELIVERY.md). Four partnerships accepted in this session; six existing accepted partnerships reconfirmed. Fourteen other new requests remain pending.
+
+- [ThyraFemme Balance: Ingredients, Prices & Buying Guide](/topics/wellness/womens-health/thyrafemme-balance) · en-US · User-provided affiliate link; seller artwork and offer reviewed 23 November 2026.

@@ -71,6 +71,7 @@ const hubs = [
       ['Nutrition', 'Explore greens powders, botanicals, amino acids and other nutrition formulas by format and serving size.', ['nutrition']],
       ['Longevity', 'Compare the named compounds, serving information and purchase terms in formulas marketed for healthy aging.', ['longevity']],
       ['Men’s Health', 'Compare ingredient lists, bottle counts and one-time or subscription terms for products marketed to men.', ['mens-health']],
+      ['Women’s Health', 'Compare supplement labels, safety questions and purchase terms for products marketed to women.', ['womens-health']],
       ['Joints', 'Check ingredient amounts, warnings and tablet counts in guides to joint formulas.', ['joint-health']],
       ['Collagen', 'Check collagen sources, serving information and potential allergens.', ['collagen']],
       ['Vision', 'Compare the listed nutrients, tablet counts and purchase terms for eye-health formulas.', ['vision-health']],

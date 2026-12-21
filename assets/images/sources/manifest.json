@@ -2996,5 +2996,57 @@
     "usedBy": [
       "topics/wellness/nutrition/nerve-soothe.html"
     ]
+  },
+  {
+    "sourceUrl": "https://getthyrafemme.cc/includes/img/index-hero-img.png",
+    "path": "/assets/images/sources/thyrafemme-hero.png",
+    "width": 674,
+    "height": 551,
+    "sha256": "77b8418e5c2678d8a82cf26dae40454f1acf2a78f6cc6291722bd79afbf6091f",
+    "bytes": 79421,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/womens-health/thyrafemme-balance.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://getthyrafemme.cc/includes/img/product-1.png",
+    "path": "/assets/images/sources/thyrafemme-pack-1.png",
+    "width": 700,
+    "height": 1047,
+    "sha256": "b6f70c69d1bb71d042e85300f42f505f176c9bf6c12bbb3bc1da0873d2a4a9f1",
+    "bytes": 182170,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/womens-health/thyrafemme-balance.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://getthyrafemme.cc/includes/img/product-2.png",
+    "path": "/assets/images/sources/thyrafemme-pack-2.png",
+    "width": 364,
+    "height": 322,
+    "sha256": "3180f0059cb16d68cbc524e90006ded57ec2fedfee3c2692af643e6378c155fd",
+    "bytes": 38593,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/womens-health/thyrafemme-balance.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://getthyrafemme.cc/includes/img/product-3.png",
+    "path": "/assets/images/sources/thyrafemme-pack-3.png",
+    "width": 306,
+    "height": 326,
+    "sha256": "d3f1687228beaf6ea669d0bfe1464e97a4734a9f6df96d661f97ab0fe50fa442",
+    "bytes": 33563,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/womens-health/thyrafemme-balance.html"
+    ]
   }
 ]

@@ -1316,6 +1316,16 @@
       "source": "/synaptigen-v2.html",
       "destination": "/topics/wellness/brain-health/synaptigen-v2",
       "permanent": true
+    },
+    {
+      "source": "/thyrafemme-balance",
+      "destination": "/topics/wellness/womens-health/thyrafemme-balance",
+      "permanent": true
+    },
+    {
+      "source": "/thyrafemme-balance.html",
+      "destination": "/topics/wellness/womens-health/thyrafemme-balance",
+      "permanent": true
     }
   ],
   "headers": [

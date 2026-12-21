@@ -883,6 +883,34 @@ const blogArticles = [
   "affiliateStatus": "Digistore24 partnership accepted; exact promotional link copied from the account on 5 November 2026. No order placed."
 },
 // digistore-20261031:end
+{
+  "id": 10990,
+  "topic": "wellness",
+  "subtopic": "womens-health",
+  "locale": "en-US",
+  "market": "United States; shipping availability must be confirmed",
+  "category": "Thyroid wellness",
+  "audience": "Adults reviewing thyroid wellness supplements",
+  "title": "ThyraFemme Balance: Ingredients, Prices & Buying Guide",
+  "summary": "ThyraFemme Balance is a capsule supplement marketed to women for thyroid and daily wellness support. Explore the ingredients, safety considerations and bundle costs before deciding whether to order.",
+  "highlights": [
+    "60 capsules shown on bottle",
+    "Compare 1, 3 and 6 bottle packs",
+    "Review thyroid medication interactions"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "Check current offer",
+  "reviewUrl": "topics/wellness/womens-health/thyrafemme-balance.html",
+  "bookingUrl": "/topics/wellness/womens-health/thyrafemme-balance",
+  "imageUrl": "assets/images/sources/thyrafemme-hero.png",
+  "imageAlt": "ThyraFemme Balance bottle in seller artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Digistore24",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status and commissions not independently verified."
+},
 // supplement-comparisons:start
 {
   "id": 11001,
