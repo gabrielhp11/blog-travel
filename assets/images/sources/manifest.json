@@ -3168,5 +3168,58 @@
     "usedBy": [
       "topics/wellness/gut-health/villora.html"
     ]
+  },
+  {
+    "sourceUrl": "https://files.leadconnectorhq.com/file/6b0569f9d50d9db796c3d6d0/vigorsana-fr-1-bottle-navy-pdp.png.png",
+    "path": "/assets/images/sources/vigorsana-fr-single.png",
+    "width": 721,
+    "height": 1280,
+    "sha256": "f55a8a7dade242d330d1ace446cfbabf871dec03a9b8723702e20847342c8aba",
+    "bytes": 435413,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/longevity/vigorsana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6a7698279a9c7792ea332489.png?v=2",
+    "path": "/assets/images/sources/vigorsana-fr-bottle.png",
+    "width": 1280,
+    "height": 1237,
+    "sha256": "2ed38a24c4c72a6775455c92e00cba00f2b7167ab09d4849d15c7ea757d0e079",
+    "bytes": 951406,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/longevity/vigorsana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6a76982703343f290f50d6d9.png?v=2",
+    "path": "/assets/images/sources/vigorsana-fr-bundle.png",
+    "width": 1280,
+    "height": 1044,
+    "sha256": "79010339c743ecd6fbc2fa13af1b4a8911944567a10ce9ed22621efc15314991",
+    "bytes": 795548,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/longevity/vigorsana.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://assets.cdn.filesafe.space/L4LdQDk3vJiv9duiMlUd/media/6a6c56a3497cd89d24874399.pdf",
+    "path": "/assets/images/sources/vigorsana-fr-label.png",
+    "width": 1600,
+    "height": 625,
+    "sha256": "25c09fa47044c070c3ef9b4df70e10afa70c3a1b80c28315276b531be8f17d19",
+    "bytes": 276667,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/longevity/vigorsana.html"
+    ],
+    "note": "Rendered from French supplier label PDF."
   }
 ]

@@ -54,7 +54,7 @@ Lista operacional das páginas de produto e curso no catálogo público. O catá
 
 7. **VigorSana** · Suplemento / bem-estar masculino  
    Página: <https://blog-travel-eight.vercel.app/topics/wellness/longevity/vigorsana>  
-   Oferta: <https://myvigorsana.com/vigorsana-pdp-fe#aff=gabrielhenriquep123f97e>
+   Oferta: <https://myvigorsana.com/fr/vigorsana-pdp-fe#aff=gabrielhenriquep123f97e>
 
 8. **Prime Perform Pro** · Suplemento / bem-estar masculino  
    Página: <https://blog-travel-eight.vercel.app/topics/wellness/mens-health/prime-perform-pro>  
