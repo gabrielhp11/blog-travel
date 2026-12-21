@@ -16,3 +16,33 @@
 
 .page-herosana-caliber table{width:100%;border-collapse:collapse}.page-herosana-caliber th,.page-herosana-caliber td{padding:10px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.page-herosana-caliber .feature-grid{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
 .page-herosana-caliber .label-grid > *{min-width:0}.page-herosana-caliber .comparison-scroll{width:100%;min-width:0;overflow-x:auto}
+
+.page-herosana-caliber .cost-tool {
+  margin-top: 24px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+.page-herosana-caliber .cost-tool select {
+  display: block;
+  margin-top: 8px;
+  padding: 10px 14px;
+  max-width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+}
+.page-herosana-caliber #bundle-result {font-weight: 700; color: var(--accent)}
+.page-herosana-caliber #faq details {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.page-herosana-caliber #faq summary {cursor: pointer; font-weight: 700}
+.page-herosana-caliber :focus-visible {outline: 3px solid var(--accent); outline-offset: 3px}
+.page-herosana-caliber .label-photo img {max-width: 100%}
+@media (prefers-reduced-motion: reduce) {
+  .page-herosana-caliber * {scroll-behavior: auto !important}
+}

@@ -767,7 +767,7 @@ Created 17 Portuguese guides for missing active affiliations, each with three or
 - [SlimSana: Inhaltsstoffe, Kosten & Kaufbedingungen](/topics/wellness/metabolic-health/slimsana) · de-DE
 - [MetaboSana: Etikett, EGCG-Hinweise & Kosten](/topics/wellness/metabolic-health/metabosana) · de-DE
 - [GlucoSana: Chrom-Etikett & Kaufbedingungen](/topics/wellness/metabolic-health/glucosana) · de-DE
-- [HeroSana Caliber: Gummies, Etikett & Abo-Checks](/topics/wellness/mens-health/herosana-caliber) · de-DE
+- [HeroSana Caliber Gummies: Ingredients, Costs & Buying Guide](/topics/wellness/mens-health/herosana-caliber) · en-GB
 - [GlucoTrust auf Deutsch: Etikett & Kaufkosten](/topics/wellness/metabolic-health/glucotrust-german) · de-DE
 - [Gluconite: Pack Costs, Returns & Label Questions](/topics/wellness/nutrition/gluconite) · en
 - [Insulin Herb Berberine: Costs & Formula Questions](/topics/wellness/metabolic-health/insulin-herb-berberine) · en

@@ -1,5 +1,13 @@
 # Referência de padrão de páginas PokiSky
 
+## English offer guides
+
+Use the HeroSana Caliber guide as a reference for English product pages. Keep the opening focused on the product, the intended audience and the seller’s stated purpose. Show the product image, a clear affiliate disclosure and a descriptive link to the current offer.
+
+Include a source-based overview, readable label information, distinct supporting images, suitability considerations, bundle totals, renewal and return terms, and answers to practical buying questions. Date historical prices and distinguish supplier claims from evidence. Use the current label for directions and flag conflicting instructions. Avoid invented testimonials, urgency, clinical results and unsupported promises.
+
+Check the layout at narrow and wide screen widths. Preserve keyboard navigation, visible focus, descriptive image alternatives and readable content without JavaScript. Interactive tools should supplement the information already visible on the page.
+
 Este arquivo define o padrão mínimo para todas as páginas de review/landing do projeto e serve como guia de manutenção para novos itens e alterações futuras.
 
 ## 1. Padrão de URL e estrutura de arquivos
