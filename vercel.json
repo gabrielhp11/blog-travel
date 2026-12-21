@@ -1356,6 +1356,16 @@
       "source": "/villora.html",
       "destination": "/topics/wellness/gut-health/villora",
       "permanent": true
+    },
+    {
+      "source": "/vigorsana",
+      "destination": "/topics/wellness/longevity/vigorsana",
+      "permanent": true
+    },
+    {
+      "source": "/vigorsana.html",
+      "destination": "/topics/wellness/longevity/vigorsana",
+      "permanent": true
     }
   ],
   "headers": [
