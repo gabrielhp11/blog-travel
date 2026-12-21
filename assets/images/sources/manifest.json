@@ -3142,5 +3142,31 @@
       "topics/wellness/brain-health/peakpeacesana.html"
     ],
     "note": "Rendered from supplier PDF, evening label."
+  },
+  {
+    "sourceUrl": "https://img.funnelish.com/110484/0/1790511059-villora-1-bottle-transparent-lite.webp",
+    "path": "/assets/images/sources/villora-bottle.webp",
+    "width": 478,
+    "height": 900,
+    "sha256": "a514be3a7e6286c616658197c7a51d0fc7dda70b3ddbd73c62922b14bdcf3013",
+    "bytes": 45582,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/gut-health/villora.html"
+    ]
+  },
+  {
+    "sourceUrl": "https://img.funnelish.com/110484/0/1789638660-villora-label-2000.jpg",
+    "path": "/assets/images/sources/villora-label.jpg",
+    "width": 2000,
+    "height": 720,
+    "sha256": "c1efa46e56cc915a6be5ace826a7cbdf72a2f70a2b8f58ec351050929dff3071",
+    "bytes": 263050,
+    "retrievedAt": "2026-11-23T00:00:00.000Z",
+    "status": "cached",
+    "usedBy": [
+      "topics/wellness/gut-health/villora.html"
+    ]
   }
 ]

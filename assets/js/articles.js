@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10993,
+  "topic": "wellness",
+  "subtopic": "gut-health",
+  "locale": "en-US",
+  "market": "United States; confirm shipping at checkout",
+  "category": "Digestive wellness",
+  "audience": "Adults comparing fiber and probiotic supplements",
+  "title": "Villora: Ingredients, Bundle Prices and Label Guide",
+  "summary": "Villora is a daily capsule supplement combining a proprietary plant blend and Lactobacillus acidophilus. Review the label, safety questions and package costs before deciding whether to order.",
+  "highlights": [
+    "695 mg proprietary blend",
+    "30 capsules per bottle",
+    "Check walnut and water warnings"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current Villora offer",
+  "reviewUrl": "topics/wellness/gut-health/villora.html",
+  "bookingUrl": "/topics/wellness/gut-health/villora",
+  "imageUrl": "assets/images/sources/villora-bottle.webp",
+  "imageAlt": "Villora Daily Gut Support Complex bottle",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10992,
   "topic": "wellness",
   "subtopic": "brain-health",

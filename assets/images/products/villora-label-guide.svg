@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Villora label reading guide">
+<rect width="800" height="420" rx="24" fill="#edf3e3"/>
+<g font-family="system-ui,sans-serif" fill="#293421">
+<text x="34" y="49" font-size="25" font-weight="700">Villora · Label reading guide</text>
+<g fill="#fff" stroke="#cad8b9"><rect x="32" y="76" width="736" height="86" rx="14"/><rect x="32" y="174" width="736" height="86" rx="14"/><rect x="32" y="272" width="736" height="86" rx="14"/></g>
+<g fill="#456335"><circle cx="65" cy="119" r="13"/><circle cx="65" cy="217" r="13"/><circle cx="65" cy="315" r="13"/></g>
+<g font-size="20" font-weight="700"><text x="92" y="110">695 mg · proprietary blend</text><text x="92" y="208">1.5 billion CFU · at manufacture</text><text x="92" y="306">Allergen · walnut</text></g>
+<g font-size="17" fill="#536047"><text x="92" y="139">Individual ingredient weights are not listed.</text><text x="92" y="237">The label image does not identify the probiotic strain.</text><text x="92" y="335">Read the full label and its water and swallowing warnings.</text></g>
+<text x="34" y="392" font-size="14" fill="#536047">PokiSky editorial illustration · Based on the seller’s label</text>
+</g></svg>
