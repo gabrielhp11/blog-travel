@@ -1,0 +1,20 @@
+.page-oxydental {--bg:#f3f8f6;--ink:#203c36;--muted:#50675e;--accent:#28634f;--accent-soft:#dcece4;--gold:#80612f;--line:rgba(37,83,65,.19)}
+.page-oxydental .topbar {background:var(--bg)}
+.page-oxydental .product-card,.page-oxydental .source-figure,.page-oxydental .cost-tool {background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0}
+.page-oxydental .product-card img {width:100%;height:auto;display:block}
+.page-oxydental figcaption {padding:12px 16px;color:var(--muted);font-size:.82rem}
+.page-oxydental .label-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:center}
+.page-oxydental .source-figure img,.page-oxydental .card img {display:block;width:100%;height:auto}
+.page-oxydental .card img {border-radius:12px}
+.page-oxydental .pack-price {font-size:2rem;color:var(--accent);font-weight:700}
+.page-oxydental .cost-tool {margin:24px 0;padding:20px}
+.page-oxydental .cost-tool select {font:inherit;color:var(--ink);padding:8px;border-radius:8px}
+.page-oxydental #faq details {padding:16px 0;border-bottom:1px solid var(--line)}
+.page-oxydental #faq summary {cursor:pointer;font-weight:700}
+.page-oxydental :focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:760px) {
+  .page-oxydental .label-grid {grid-template-columns:1fr}
+  .page-oxydental .nav {flex-wrap:wrap;gap:10px;padding-block:10px}
+  .page-oxydental .nav-links {gap:12px;font-size:.85rem}
+}
+.page-oxydental .pack-card img {height:180px;width:100%;object-fit:contain;margin-bottom:12px}

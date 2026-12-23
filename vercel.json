@@ -1386,6 +1386,16 @@
       "source": "/wegoslim.html",
       "destination": "/topics/wellness/nutrition/wegoslim",
       "permanent": true
+    },
+    {
+      "source": "/oxydental",
+      "destination": "/topics/wellness/nutrition/oxydental",
+      "permanent": true
+    },
+    {
+      "source": "/oxydental.html",
+      "destination": "/topics/wellness/nutrition/oxydental",
+      "permanent": true
     }
   ],
   "headers": [

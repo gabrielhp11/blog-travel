@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10996,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Oral wellness",
+  "audience": "Adults comparing oral wellness supplements",
+  "title": "OxyDental Pro: Ingredients, Prices and Safety Guide",
+  "summary": "OxyDental Pro is a chewable dietary supplement marketed for oral wellness. Review its mineral amounts, proprietary blend and package prices before deciding whether to order.",
+  "highlights": [
+    "30 tablets per bottle",
+    "120 mg proprietary blend",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Chewable dietary supplement",
+  "ctaText": "View current OxyDental Pro offer",
+  "reviewUrl": "topics/wellness/nutrition/oxydental.html",
+  "bookingUrl": "https://oxydental24.com/text.php#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/oxydental-prod_1_bottle.png",
+  "imageAlt": "OxyDental Pro bottle",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10995,
   "topic": "wellness",
   "subtopic": "nutrition",

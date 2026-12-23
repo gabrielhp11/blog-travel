@@ -3390,5 +3390,70 @@
     "bytes": 1030979,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://oxydental24.com/statics/img/prod_1_bottle.png",
+    "usedBy": [
+      "topics/wellness/nutrition/oxydental.html"
+    ],
+    "path": "/assets/images/sources/oxydental-prod_1_bottle.png",
+    "width": 733,
+    "height": 858,
+    "sha256": "63f2e9fa6e1befa9f1f450d1f815a5175d1db394f7e284359b5db4b4ee2c9238",
+    "bytes": 87880,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://oxydental24.com/statics/img/fe_6_bottle_mob.png",
+    "usedBy": [
+      "topics/wellness/nutrition/oxydental.html"
+    ],
+    "path": "/assets/images/sources/oxydental-fe_6_bottle_mob.png",
+    "width": 1234,
+    "height": 916,
+    "sha256": "ab997ec94f70863eca79918d06a2c1cd0501fc5e8e1d1d3a8833a7f7b45ebb26",
+    "bytes": 201526,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://oxydental24.com/statics/img/label.png",
+    "usedBy": [
+      "topics/wellness/nutrition/oxydental.html"
+    ],
+    "path": "/assets/images/sources/oxydental-label.png",
+    "width": 3114,
+    "height": 1212,
+    "sha256": "7f64eb55e2c64e5fa703ab79c46516c2fb1ad4c338db5350aa567df783fdddb3",
+    "bytes": 432715,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://oxydental24.com/statics/img/ingredient1.png",
+    "usedBy": [
+      "topics/wellness/nutrition/oxydental.html"
+    ],
+    "path": "/assets/images/sources/oxydental-ingredient1.png",
+    "width": 737,
+    "height": 669,
+    "sha256": "4b75e6910be0150e84a3971f9008f3dffba980ef65342ca2a49bcbb8fcc2843f",
+    "bytes": 93933,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://oxydental24.com/statics/img/ingredient2.png",
+    "usedBy": [
+      "topics/wellness/nutrition/oxydental.html"
+    ],
+    "path": "/assets/images/sources/oxydental-ingredient2.png",
+    "width": 737,
+    "height": 669,
+    "sha256": "7b45aa391458730b4979fa4ce14959116f0e3b093adcbacbb09f3b7f49fa7f7e",
+    "bytes": 165526,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]
