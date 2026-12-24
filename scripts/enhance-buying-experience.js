@@ -17,6 +17,7 @@ for (const file of files) {
  const guide=guides.find(g=>g.reviewUrl===file);
  const lang=(guide?localeOf(guide):$('html').attr('lang')||'en').slice(0,2); const t=copy[lang]||copy.en;
  if (!$('link[href="/assets/css/experience.css"]').length) insert($('head')[0].sourceCodeLocation.endTag.startOffset,'<link rel="stylesheet" href="/assets/css/experience.css" />\n');
+ if (file === 'topics/wellness/longevity/collagen.html' && !$('link[href="/assets/css/supplement-market.css"]').length) insert($('head')[0].sourceCodeLocation.endTag.startOffset,'<link rel="stylesheet" href="/assets/css/supplement-market.css" />\n');
  if (guide) {
   const main=$('main').first();
   if (!main.attr('id')) {
@@ -38,7 +39,15 @@ for (const file of files) {
   const hero=$('.hero').first();
   const cta=hero.find('a.btn[href]').filter((i,e)=>/^https?:\/\//.test($(e).attr('href'))).first();
   const offer=cta.length?`<a class="btn btn-primary" href="${esc(cta.attr('href'))}" target="_blank" rel="${esc(cta.attr('rel')||'noopener noreferrer')}">${t.next} <span aria-hidden="true">↗</span></a>`:guide.sourceProductId?`<a class="btn btn-primary" href="${esc(guide.bookingUrl)}">${lang==='en'?'Read the registered product guide':t.next} →</a>`:'';
-  const block=`<!-- buying-experience:start --><section class="buying-experience" aria-labelledby="buying-summary"><div class="container"><div class="buying-summary"><div><p class="eyebrow">${t.quick}</p><h2 id="buying-summary">${t.overview}</h2><p>${esc(guide.summary)}</p>${facts.length?`<ul class="buying-facts" aria-label="${t.facts}">${facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</div><div class="buying-next"><h3>${t.checks}</h3><p>${t.note}</p>${offer}<a class="buying-disclosure" href="/affiliate-disclosure">${t.disclosure}</a></div></div><nav class="guide-contents" aria-label="${t.contents}"><strong>${t.contents}</strong><ol>${headings.map(h=>`<li><a href="#${esc(h.id)}">${esc(h.text)}</a></li>`).join('')}</ol></nav>${comparison}</div></section><!-- buying-experience:end -->\n`;
+  const sponsored = cta.length && /\bsponsored\b/i.test(cta.attr('rel') || '');
+  const linkNote = !cta.length ? '' : ({
+    en: sponsored ? 'Affiliate link · PokiSky may earn a commission.' : 'Seller link · Check current terms with the provider.',
+    de: sponsored ? 'Affiliate-Link · PokiSky kann eine Provision erhalten.' : 'Anbieterlink · Aktuelle Bedingungen prüfen.',
+    pt: sponsored ? 'Link de afiliado · A PokiSky pode receber comissão.' : 'Link do vendedor · Confira as condições atuais.',
+    fr: sponsored ? 'Lien affilié · PokiSky peut recevoir une commission.' : 'Lien du vendeur · Vérifiez les conditions actuelles.'
+  }[lang] || '');
+  const collagen = file === 'topics/wellness/longevity/collagen.html' ? `<section class="collagen-checks" aria-labelledby="collagen-label-checks"><h2 id="collagen-label-checks">Compare collagen labels before buying</h2><p>Advanced Collagen Plus is described by its seller as a powder with bovine, chicken, marine and eggshell-membrane sources. Check the current package against these details.</p><ul><li><strong>Sources and allergens</strong> — Compare the named animal sources and allergen statements with the full label of any alternative.</li><li><strong>Amount per serving</strong> — Compare grams of collagen per stated serving and the number of servings per pack. A larger amount alone does not establish better results.</li><li><strong>Full order cost</strong> — Check the total for the selected pack, shipping, renewal and return conditions.</li></ul><p><a href="/guides/wellness#collagen">Browse collagen guides</a> · <a href="/guides/supplement-comparisons">Explore label comparison methods</a></p></section>` : '';
+  const block=`<!-- buying-experience:start --><section class="buying-experience" aria-labelledby="buying-summary"><div class="container"><div class="buying-summary"><div><p class="eyebrow">${t.quick}</p><h2 id="buying-summary">${t.overview}</h2><p>${esc(guide.summary)}</p>${facts.length?`<ul class="buying-facts" aria-label="${t.facts}">${facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</div><div class="buying-next"><h3>${t.checks}</h3><p>${t.note}</p>${offer}${linkNote ? `<p class="buying-link-note">${esc(linkNote)}</p>` : ''}<a class="buying-disclosure" href="/affiliate-disclosure">${t.disclosure}</a></div></div>${collagen}<nav class="guide-contents" aria-label="${t.contents}"><strong>${t.contents}</strong><ol>${headings.map(h=>`<li><a href="#${esc(h.id)}">${esc(h.text)}</a></li>`).join('')}</ol></nav>${comparison}</div></section><!-- buying-experience:end -->\n`;
   insert(hero.length?hero[0].sourceCodeLocation.endOffset:main[0].sourceCodeLocation.startTag.endOffset,'\n'+block);
  }
  edits.sort((a,b)=>b.start-a.start||b.end-a.end);

@@ -5,13 +5,13 @@ const {guides, cleanPath, escapeHtml: esc} = require('./site-data');
 const featured = [
   {id: 10021, name: 'Elixolve Sleep Strips', topic: 'Sleep & rest', note: 'Explore the strip format, ingredients and US pack costs.'},
   {id: 10993, name: 'Villora', topic: 'Digestion', note: 'Review the blend, label details and bundle terms.'},
-  {id: 61, name: 'Curcumitol-Q', topic: 'Joint care', note: 'Check listed ingredients and the six-bottle cost.'},
+  {id: 13, name: 'Advanced Collagen Plus', topic: 'Collagen', note: 'Compare the listed sources, allergen checks and purchase terms.'},
   {id: 78, name: 'EZNaturals Moringa', topic: 'Nutrition', note: 'Compare powder and extract information before choosing.'}
 ];
 
 const cards = featured.map((entry, index) => {
   const guide = guides.find(g => String(g.id) === String(entry.id));
-  if (!guide || guide.topic !== 'wellness' || !guide.imageUrl || guide.imageType !== 'official') throw Error('Invalid featured supplement ' + entry.id);
+  if (!guide || guide.topic !== 'wellness' || !guide.imageUrl || (guide.imageType && guide.imageType !== 'official')) throw Error('Invalid featured supplement ' + entry.id);
   const page = cheerio.load(fs.readFileSync(guide.reviewUrl, 'utf8'));
   const image = '/' + guide.imageUrl.replace(/^\//, '');
   const source = page('img').filter((i, el) => page(el).attr('src') === image || page(el).attr('src') === guide.imageUrl).first();

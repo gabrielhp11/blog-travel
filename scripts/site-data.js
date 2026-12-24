@@ -88,9 +88,9 @@ const supplementLibraryGuidePaths = new Set([
 hubs.push({
   key: 'supplement-library',
   file: 'guides/supplement-library.html',
-  title: 'Supplement library: five source-based product guides',
+  title: 'Supplement library: labels, formats and purchase checks',
   label: 'Supplement library',
-  description: 'A focused English-language supplement library with five source-based product guides. Compare formats, label disclosures, seller claims and purchase terms without treating marketing as evidence.',
+  description: 'A focused English-language collection of selected supplement guides. Compare formats, label disclosures, seller claims and purchase terms without treating marketing as evidence.',
   lang: 'en',
   nav: false,
   parent: 'wellness',
@@ -99,7 +99,7 @@ hubs.push({
   select: article => supplementLibraryGuidePaths.has(article.reviewUrl),
   groupBy: 'topic',
   groups: [
-    ['Five product guides', 'Each guide keeps supplier statements separate from independent evidence and highlights information to verify before purchase.', ['wellness']]
+    ['Selected product guides', 'Each guide keeps supplier statements separate from independent evidence and highlights information to verify before purchase.', ['wellness']]
   ],
   faqs: [
     {q: 'Are these product trials or medical recommendations?', a: 'No. The guides summarise publicly available seller information and buying considerations. PokiSky has not independently tested these finished products or established their health effects.'},

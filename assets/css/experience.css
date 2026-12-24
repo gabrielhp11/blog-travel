@@ -100,3 +100,5 @@ body:not(.editorial-page) .hero-inner { display: grid; grid-template-columns: mi
 .comparison-scroll tbody th { width: 23%; }
 .comparison-scroll tr:last-child > * { border-bottom: 0; }
 .decision-takeaway { margin-top: 20px; padding-left: 16px; border-left: 3px solid var(--accent); }
+
+.buying-link-note { font-size: .78rem; color: #59665d; margin: 8px 0; }

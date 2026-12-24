@@ -27,3 +27,13 @@ https://blog-travel-eight.vercel.app/?utm_source=instagram&utm_medium=organic_so
 Keep the five visual directions and source-based buying questions from the social campaign. Do not imply tested health outcomes or common delivery eligibility. Review Instagram's actual crop before uploading vertical artwork; do not crop away product names, PokiSky or disclosures. Plain caption URLs should not be described as clickable website buttons.
 
 No account credentials, authentication codes or private account settings are stored here. No automatic Pinterest-to-Instagram synchronisation, Facebook cross-posting connection or scheduled posting was configured during this profile setup.
+
+## Current bio verified 8 January 2027
+
+The web editor saved and displayed the following bio after reload. The website field remained read-only in the web editor.
+
+```text
+Source-based supplement buying guides
+Labels • Ingredients • Costs
+Explore the guides below ↓
+```

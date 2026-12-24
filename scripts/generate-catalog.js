@@ -49,7 +49,7 @@ for (const hub of hubs) {
   const imageUrl = hub.imagePath ? `/${hub.imagePath}` : `/assets/images/products/${image}`;
   const parentHub = hub.parent ? hubs.find(item => item.key === hub.parent) : null;
   const supplementTopicLinks = [];
-  const groups = hub.groups.map(([title, intro, keys]) => {
+  const groups = hub.key === 'supplement-comparisons' ? require('./comparison-directory').renderComparisonDirectory(articles, renderCard, esc) : hub.groups.map(([title, intro, keys]) => {
     const group = articles.filter(article => keys.includes(groupKey(hub, article)));
     if (!group.length) return '';
     const german = keys.includes('de-DE') && lang !== 'de';
@@ -76,7 +76,7 @@ for (const hub of hubs) {
   if (hub.key === 'wellness') {
     supplementTopicLinks.push(renderSupplementTopicLink('Compare labels', '/guides/supplement-comparisons', 'labels'));
     intro = `<section class="supplement-library-spotlight" aria-labelledby="supplement-library-spotlight">
-      <div><p class="eyebrow">Focused English-language collection</p><h2 id="supplement-library-spotlight">Explore the supplement library</h2><p>Start with five source-based product guides covering label transparency, product formats, seller claims and purchase checks.</p></div>
+      <div><p class="eyebrow">Focused English-language collection</p><h2 id="supplement-library-spotlight">Explore the supplement library</h2><p>Browse guides by topic, then compare label information, product formats and purchase terms. Use the market notes to check whether an offer fits your location.</p></div>
       <a class="btn btn-primary" href="/guides/supplement-library">Browse the supplement library <span aria-hidden="true">&#8594;</span></a>
     </section>
     <nav class="supplement-topics" aria-labelledby="supplement-topics">
@@ -113,7 +113,7 @@ for (const hub of hubs) {
   <meta property="og:title" content="${esc(hub.title)}" /><meta property="og:description" content="${esc(hub.description)}" /><meta property="og:url" content="${url}" />
   <meta property="og:image" content="${siteUrl}${imageUrl}" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="/assets/css/main.css" />${hub.key === 'supplement-library' ? '\n  <link rel="stylesheet" href="/assets/css/supplement-library.css" />' : ''}
+  <link rel="stylesheet" href="/assets/css/main.css" />${hub.key === 'supplement-comparisons' ? '\n  <link rel="stylesheet" href="/assets/css/supplement-market.css" />' : ''}${hub.key === 'supplement-library' ? '\n  <link rel="stylesheet" href="/assets/css/supplement-library.css" />' : ''}
   ${jsonLd({'@context': 'https://schema.org', '@graph': graph})}
 </head><body class="guide-index">
   <a class="skip-link" href="#main-content">${lang.startsWith('de') ? 'Zum Inhalt' : 'Skip to content'}</a>

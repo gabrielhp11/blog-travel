@@ -34,12 +34,17 @@
       <h2>How we describe products</h2>
       <p>We aim to identify the product, summarize the information available from its seller, and make clear when a statement comes from the seller rather than from independent testing. Unless a page explicitly documents a first-hand evaluation, treat it as an overview of published product information—not a personal test or a clinical assessment.</p>
       <p>We do not publish ratings, customer quotations, ingredient quantities, prices, guarantees, or performance results as our own unless we can substantiate them. Seller claims and product details can change; check the linked seller page and product label before deciding.</p>
+      <h2>Website measurement</h2>
+      <p>When Web Analytics is enabled, we use Vercel Web Analytics to understand page visits and aggregate seller-button clicks. Click events identify the public guide and button location. They do not include search text or checkout URLs. A click does not confirm a purchase.</p>
       <h2>Health products</h2>
       <p>Supplement pages are for general information and are not medical advice. A supplement is not a substitute for diagnosis or treatment. Review the current label and consult a qualified health professional about suitability, interactions, pregnancy, existing conditions, or medication use.</p>
       <p><a class="btn btn-secondary" href="/">Return to PokiSky</a></p>
     </main>
     <footer class="footer"><div class="container footer-inner"><span>PokiSky</span><span>Product information and travel guides.</span></div></footer>
-  <!-- pokisky-affiliate-tracking:start -->
+  <!-- pokisky-commerce-analytics -->
+<script defer src="/assets/js/commerce-analytics.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- pokisky-affiliate-tracking:start -->
 <script defer src="https://affiliate-panel-cyan.vercel.app/tracking.js"></script>
 <!-- pokisky-affiliate-tracking:end -->
 </body>

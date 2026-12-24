@@ -74,6 +74,8 @@ for (const file of files) {
       if (element.name === 'a' && tag.attr('target') === '_blank') check(/noopener/.test(tag.attr('rel') || ''), file, `Missing noopener: ${value}`);
       return;
     }
+    // Vercel serves this platform-managed analytics script after enabling Web Analytics.
+    if (element.name === "script" && url.pathname === "/_vercel/insights/script.js" && !url.search) return;
     const target = resolveFile(url);
     check(Boolean(target), file, `Missing internal file: ${value}`);
     if (element.name === 'a') {
