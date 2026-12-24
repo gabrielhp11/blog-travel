@@ -1406,6 +1406,16 @@
       "source": "/t20.html",
       "destination": "/topics/wellness/nutrition/t20",
       "permanent": true
+    },
+    {
+      "source": "/seroburn",
+      "destination": "/topics/wellness/nutrition/seroburn",
+      "permanent": true
+    },
+    {
+      "source": "/seroburn.html",
+      "destination": "/topics/wellness/nutrition/seroburn",
+      "permanent": true
     }
   ],
   "headers": [

@@ -834,3 +834,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [OxyDental Pro: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/oxydental) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.
 
 - [T20: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/t20) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.
+
+- [SeroBurn: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/seroburn) · en-US · User-provided affiliate link; label and prices from a third-party review.

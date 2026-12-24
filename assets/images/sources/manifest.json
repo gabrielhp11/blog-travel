@@ -3507,5 +3507,57 @@
     "bytes": 178795,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://redditreviews.site/sero-burn-review/img/uploads-seroburn-3am.webp",
+    "usedBy": [
+      "topics/wellness/nutrition/seroburn.html"
+    ],
+    "path": "/assets/images/sources/seroburn-bottle.webp",
+    "width": 383,
+    "height": 450,
+    "sha256": "3b1960016fa892e504e387f420cd8da819c42e0d3fff1c9ba2a709225cf43a02",
+    "bytes": 19456,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://redditreviews.site/sero-burn-review/img/uploads-seroburn-am.webp",
+    "usedBy": [
+      "topics/wellness/nutrition/seroburn.html"
+    ],
+    "path": "/assets/images/sources/seroburn-label.webp",
+    "width": 1000,
+    "height": 364,
+    "sha256": "b4df12e704978c6c757abbb91b92de5ec0ce76479210fdc04bb1503d2685a029",
+    "bytes": 53280,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://redditreviews.site/sero-burn-review/img/uploads-seroburn-2am.webp",
+    "usedBy": [
+      "topics/wellness/nutrition/seroburn.html"
+    ],
+    "path": "/assets/images/sources/seroburn-two.webp",
+    "width": 434,
+    "height": 450,
+    "sha256": "fa051ed1350feebe03b12510dea678856bb69cd1646a220005bf4153a902379a",
+    "bytes": 25230,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://redditreviews.site/sero-burn-review/img/uploads-seroburn-6amplus2pm.webp",
+    "usedBy": [
+      "topics/wellness/nutrition/seroburn.html"
+    ],
+    "path": "/assets/images/sources/seroburn-six.webp",
+    "width": 748,
+    "height": 450,
+    "sha256": "789f2bdca7e2cf8bb55b84cd51d90264ea701beb2615825cdcd00c71e5e323eb",
+    "bytes": 39196,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]

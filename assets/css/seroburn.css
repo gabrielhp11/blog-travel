@@ -1,0 +1,20 @@
+.page-seroburn {--bg:#f3f8f6;--ink:#203c36;--muted:#50675e;--accent:#28634f;--accent-soft:#dcece4;--gold:#80612f;--line:rgba(37,83,65,.19)}
+.page-seroburn .topbar {background:var(--bg)}
+.page-seroburn .product-card,.page-seroburn .source-figure,.page-seroburn .cost-tool {background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0}
+.page-seroburn .product-card img {width:100%;height:auto;display:block}
+.page-seroburn figcaption {padding:12px 16px;color:var(--muted);font-size:.82rem}
+.page-seroburn .label-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:center}
+.page-seroburn .source-figure img,.page-seroburn .card img {display:block;width:100%;height:auto}
+.page-seroburn .card img {border-radius:12px}
+.page-seroburn .pack-price {font-size:2rem;color:var(--accent);font-weight:700}
+.page-seroburn .cost-tool {margin:24px 0;padding:20px}
+.page-seroburn .cost-tool select {font:inherit;color:var(--ink);padding:8px;border-radius:8px}
+.page-seroburn #faq details {padding:16px 0;border-bottom:1px solid var(--line)}
+.page-seroburn #faq summary {cursor:pointer;font-weight:700}
+.page-seroburn :focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:760px) {
+  .page-seroburn .label-grid {grid-template-columns:1fr}
+  .page-seroburn .nav {flex-wrap:wrap;gap:10px;padding-block:10px}
+  .page-seroburn .nav-links {gap:12px;font-size:.85rem}
+}
+.page-seroburn .pack-card img {height:180px;width:100%;object-fit:contain;margin-bottom:12px}

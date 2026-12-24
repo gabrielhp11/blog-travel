@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10998,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Weight management",
+  "audience": "Adults comparing weight management supplements",
+  "title": "SeroBurn: Ingredients, Prices and Safety Guide",
+  "summary": "SeroBurn is a morning capsule supplement marketed for weight management. Review its vitamin and mineral amounts, proprietary blend and package costs before deciding whether to order.",
+  "highlights": [
+    "843.5 mg AM blend",
+    "30 servings per bottle",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current SeroBurn offer",
+  "reviewUrl": "topics/wellness/nutrition/seroburn.html",
+  "bookingUrl": "https://seroburn.com/d/#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/seroburn-bottle.webp",
+  "imageAlt": "SeroBurn AM bottles",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10997,
   "topic": "wellness",
   "subtopic": "nutrition",
