@@ -26,7 +26,7 @@ const cards = home('#blog-grid .blog-post').toArray().map(element => ({dataset: 
 // Browser dataset values are strings; cheerio converts booleans automatically.
 cards.forEach(card => Object.keys(card.dataset).forEach(key => card.dataset[key] = String(card.dataset[key])));
 const handlers = {};
-const buttons = ['all','europe','german','uk','us'].map(filter=>({dataset:{filter},classList:{toggle(){}},setAttribute(){},addEventListener(name, callback){handlers[filter]=callback;}}));
+const buttons = ['all','sleep','gut-health','brain-health','nutrition','joint-health','collagen'].map(filter=>({dataset:{filter},classList:{toggle(){}},setAttribute(){},addEventListener(name, callback){handlers[filter]=callback;}}));
 const count = {textContent:''};
 const searchHandlers={}, languageHandlers={}, resetHandlers={};
 const search={value:'',addEventListener(n,fn){searchHandlers[n]=fn;},focus(){}};
@@ -38,36 +38,23 @@ vm.runInNewContext(fs.readFileSync('assets/js/main.js','utf8'), {document:{
   getElementById(id){return id === 'blog-grid' ? {querySelectorAll(){return cards;}} : id === 'guide-count' ? count : id === 'guide-search' ? search : id === 'guide-language' ? language : id === 'catalog-reset' ? reset : id === 'catalog-empty' ? empty : null;},
   querySelectorAll(){return buttons;},querySelector(){return {hidden:true};}
 }});
-handlers.europe();
-const english = guides.filter(g=>isEuropeanGuide(g) && localeOf(g).startsWith('en'));
-assert.equal(cards.filter(c=>!c.hidden).length, english.length);
-cards.forEach((card, index) => {
-  const expected = isEuropeanGuide(guides[index]) && localeOf(guides[index]).startsWith('en');
-  assert.equal(!card.hidden, expected, `Europe filter membership: ${guides[index].reviewUrl}`);
-});
-assert.ok(cards.every(c=>c.hidden || c.dataset.locale.startsWith('en')));
-handlers.german();
-assert.equal(cards.filter(c=>!c.hidden).length, guides.filter(g=>localeOf(g).startsWith('de')).length);
-handlers.uk();
-assert.equal(cards.filter(c=>!c.hidden).length, guides.filter(isUkIrelandGuide).length);
-assert.equal(count.textContent, guides.filter(isUkIrelandGuide).length + ' guides');
-handlers.us();
-assert.equal(cards.filter(c=>!c.hidden).length,guides.filter(g=>/united states|\bus\b/i.test(g.market||'')).length);
-handlers.all();assert.equal(cards.filter(c=>!c.hidden).length, guides.length);
-assert.equal(guidesFor(hubs.find(h=>h.key==='europe')).length, guides.filter(g=>isEuropeanGuide(g) && /^(en|de|fr)/.test(localeOf(g))).length);
+
+const wellness = guides.filter(g => g.topic === 'wellness');
+assert.equal(cards.length, wellness.length);
+assert.ok(cards.every(card => card.dataset.topic === 'wellness' && card.dataset.wellnessTopic));
+const topics = ['sleep','gut-health','brain-health','nutrition','joint-health','collagen'];
+for (const topic of topics) {
+  handlers[topic]();
+  assert.ok(cards.some(card => !card.hidden), topic);
+  assert.ok(cards.every(card => card.hidden || card.dataset.wellnessTopic === topic), topic);
+}
+handlers.all();
+assert.equal(cards.filter(card=>!card.hidden).length, wellness.length);
 language.value='fr'; languageHandlers.change();
-assert.equal(cards.filter(c=>!c.hidden).length, guides.filter(g=>localeOf(g).startsWith('fr')).length);
-assert.ok(cards.filter(c=>!c.hidden).every(c=>c.dataset.locale.startsWith('fr')));
+assert.equal(cards.filter(card=>!card.hidden).length, wellness.filter(g=>localeOf(g).startsWith('fr')).length);
 resetHandlers.click();
-search.value='aIrAlO'; searchHandlers.input();
-assert.equal(cards.filter(c=>!c.hidden).length,1);
-assert.ok(cards.find(c=>!c.hidden).textContent.includes('Airalo'));
-language.value='de'; languageHandlers.change();
-assert.equal(cards.filter(c=>!c.hidden).length,0);
-assert.equal(empty.hidden,false);
-resetHandlers.click(); assert.equal(cards.filter(c=>!c.hidden).length,guides.length);
-search.value='fluencia'; language.value='pt'; searchHandlers.input();
-assert.ok(cards.filter(c=>!c.hidden).some(c=>c.textContent.includes('Fluência')));
-assert.ok(cards.every(c=>c.hidden||c.dataset.locale.startsWith('pt')));
+search.value='moringa'; searchHandlers.input();
+assert.ok(cards.some(card=>!card.hidden));
+assert.ok(cards.filter(card=>!card.hidden).every(card=>/moringa/i.test(card.textContent)));
 resetHandlers.click();
-console.log(`Europe and performance checks passed: ${english.length} English Europe guides; local fonts verified; actual filters exercised.`);
+console.log('Supplement home filters, topic membership, language and search verified.');

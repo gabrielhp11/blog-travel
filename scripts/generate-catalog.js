@@ -27,15 +27,17 @@ function renderSupplementTopicLink(title, href, icon) {
   return `<a href="${href}"><span class="supplement-topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${supplementIcons[icon]}" /></svg></span><span>${esc(title)}</span></a>`;
 }
 
-let home = fs.readFileSync('index.html', 'utf8');
-home = replaceBlock(home, 'catalog', guides.map(renderCard).join('\n'));
-home = replaceBlock(home, 'catalog-count', `${guides.length} guides`);
-home = replaceBlock(home, 'planning', renderPlanningLinks('europe'));
-const homeTitle = 'PokiSky: travel, course, software and supplement buying guides';
+let home = require('./build-supplement-home').buildSupplementHome(fs.readFileSync('index.html', 'utf8'));
+const wellnessGuides = guides.filter(guide => guide.topic === 'wellness');
+const wellnessHub = hubs.find(hub => hub.key === 'wellness');
+home = replaceBlock(home, 'catalog', wellnessGuides.map((guide, index) => renderCard(guide, index).replace('data-topic="wellness"', `data-topic="wellness" data-wellness-topic="${esc(groupKey(wellnessHub, guide))}"`)).join('\n'));
+home = replaceBlock(home, 'catalog-count', `${wellnessGuides.length} guides`);
+home = replaceBlock(home, 'planning', `<section class="other-topics"><p class="supplement-kicker">PokiSky directories</p><h2>Explore other topics</h2><p>Find our travel, learning and gaming guides in their own collections.</p><nav aria-label="Other topics"><a href="/guides/travel">Travel &amp; experiences ↗</a><a href="/guides/courses">Courses &amp; digital tools ↗</a><a href="/guides/gaming">Gaming ↗</a><a href="/guides/europe">Europe directory ↗</a></nav></section>`);
+const homeTitle = 'Supplement Buying Guides & Label Comparisons | PokiSky';
 home = replaceBlock(home, 'home-schema', jsonLd({'@context': 'https://schema.org', '@graph': [
   {'@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'PokiSky', url: `${siteUrl}/`, inLanguage: 'en', availableLanguage: ['en', 'en-GB', 'en-US', 'de', 'pt-BR', 'fr-FR']},
   {'@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'PokiSky', url: `${siteUrl}/`, knowsLanguage: ['en', 'de', 'pt']},
-  {'@type': 'CollectionPage', '@id': `${siteUrl}/#webpage`, url: `${siteUrl}/`, name: homeTitle, isPartOf: {'@id': `${siteUrl}/#website`}, publisher: {'@id': `${siteUrl}/#organization`}, mainEntity: itemList(guides)}
+  {'@type': 'CollectionPage', '@id': `${siteUrl}/#webpage`, url: `${siteUrl}/`, name: homeTitle, isPartOf: {'@id': `${siteUrl}/#website`}, publisher: {'@id': `${siteUrl}/#organization`}, mainEntity: itemList(wellnessGuides)}
 ]}));
 fs.writeFileSync('index.html', home);
 fs.mkdirSync('guides', {recursive: true});

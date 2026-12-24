@@ -108,14 +108,13 @@ for (const page of planningPages) {
     check($('a[href="' + new URL(url).pathname + '"]').length > 0, page.file, 'Missing visible language switch: ' + lang);
   }
   check($('meta[name="dateModified"]').attr('content') === page.reviewed && $('time[datetime="' + page.reviewed + '"]').length === 1, page.file, 'Review date must be visible and consistent');
-  check(load('index.html')('a[href="' + cleanPath(page.file) + '"]').length > 0, 'index.html', 'Planning guide not linked: ' + page.file);
   for (const key of page.hubs) check(load(hubs.find(hub => hub.key === key).file)('a[href="' + cleanPath(page.file) + '"]').length > 0, page.file, 'Planning guide missing from hub: ' + key);
 }
 
 const home = load('index.html');
 const homeLinks = new Set(home('#blog-grid h3 a').map((i, link) => home(link).attr('href')).get());
-check(home('#blog-grid .blog-post').length === guides.length, 'index.html', 'Static catalog is out of date');
-for (const guide of guides) check(homeLinks.has(cleanPath(guide.reviewUrl)), 'index.html', `Guide not linked in static HTML: ${guide.reviewUrl}`);
+check(home('#blog-grid .blog-post').length === guides.filter(g => g.topic === 'wellness').length, 'index.html', 'Static supplement catalog is out of date');
+for (const guide of guides.filter(g => g.topic === 'wellness')) check(homeLinks.has(cleanPath(guide.reviewUrl)), 'index.html', `Guide not linked in static HTML: ${guide.reviewUrl}`);
 for (const hub of hubs) {
   const $ = load(hub.file);
   const links = new Set($('.blog-post h3 a').map((i, link) => $(link).attr('href')).get());

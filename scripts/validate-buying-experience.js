@@ -23,7 +23,7 @@ assert.ok($('#guide-search').is('input[type="search"]'));
 assert.ok($('label[for="guide-search"]').length);
 $('#blog-grid .blog-post').each((i,e)=>{
  const card=$(e); assert.equal(card.find('.post-footer a').length,1);
- assert.equal(card.find('.post-footer a').attr('href'),cleanPath(guides[i].reviewUrl));
+ assert.equal(card.find('.post-footer a').attr('href'),cleanPath(guides.filter(g => g.topic === 'wellness')[i].reviewUrl));
  assert.ok(!card.find('.post-footer a').attr('target'));
 });
 console.log(`Buying experience checks passed: ${guides.length} summaries, contents, disclosure links and guide-first catalog actions.`);

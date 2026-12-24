@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function matches(card, filter) {
     const {topic, locale, europe, network} = card.dataset;
     if (filter === 'all') return true;
+    if (card.dataset.wellnessTopic) return card.dataset.wellnessTopic === filter;
     if (filter === 'business') return topic === 'business' || topic === 'education';
     if (filter === 'europe') return europe === 'true' && locale.startsWith('en');
     if (filter === 'german') return locale.startsWith('de');
