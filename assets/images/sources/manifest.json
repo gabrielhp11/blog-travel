@@ -3455,5 +3455,57 @@
     "bytes": 165526,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://www.saveyouralpha.com/images/t20-1.png",
+    "usedBy": [
+      "topics/wellness/nutrition/t20.html"
+    ],
+    "path": "/assets/images/sources/t20-bottle.png",
+    "width": 450,
+    "height": 450,
+    "sha256": "4f59fbbfaa87dcd8d5a05d57e85bbb6ea80355c9f5b5ff7de1c9679c57a950e8",
+    "bytes": 39552,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://www.saveyouralpha.com/images/T20_factspanel_Feb25.png",
+    "usedBy": [
+      "topics/wellness/nutrition/t20.html"
+    ],
+    "path": "/assets/images/sources/t20-label.png",
+    "width": 294,
+    "height": 297,
+    "sha256": "3485323f2d0c360a07ee7eb58609bb08bf79bd7266a150aee229a1e9b2594b87",
+    "bytes": 61672,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://www.saveyouralpha.com/images/t20-3.png",
+    "usedBy": [
+      "topics/wellness/nutrition/t20.html"
+    ],
+    "path": "/assets/images/sources/t20-three.png",
+    "width": 450,
+    "height": 450,
+    "sha256": "0782b64008161eac83125217fa47b3757d24c83a7f8c08733accda4db4557b57",
+    "bytes": 62437,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://www.saveyouralpha.com/images/T20_5_plus_1_bundle.png",
+    "usedBy": [
+      "topics/wellness/nutrition/t20.html"
+    ],
+    "path": "/assets/images/sources/t20-six.png",
+    "width": 544,
+    "height": 280,
+    "sha256": "2be22a1c73f287080d1dc297c5f77c6a1650c0d0e03692c477e377e7c5aaa42c",
+    "bytes": 178795,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]

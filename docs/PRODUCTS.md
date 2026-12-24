@@ -832,3 +832,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [WeGoSlim: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/wegoslim) · en-US · User-provided affiliate link; seller offer and published label reviewed 23 November 2026.
 
 - [OxyDental Pro: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/oxydental) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.
+
+- [T20: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/t20) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.

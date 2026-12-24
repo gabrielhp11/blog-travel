@@ -1396,6 +1396,16 @@
       "source": "/oxydental.html",
       "destination": "/topics/wellness/nutrition/oxydental",
       "permanent": true
+    },
+    {
+      "source": "/t20",
+      "destination": "/topics/wellness/nutrition/t20",
+      "permanent": true
+    },
+    {
+      "source": "/t20.html",
+      "destination": "/topics/wellness/nutrition/t20",
+      "permanent": true
     }
   ],
   "headers": [

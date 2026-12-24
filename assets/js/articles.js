@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10997,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "US and Canada; confirm delivery at checkout",
+  "category": "Men’s wellness",
+  "audience": "Adults comparing men’s wellness supplements",
+  "title": "T20: Ingredients, Prices and Safety Guide",
+  "summary": "T20 is a two-capsule serving dietary supplement marketed for men’s wellness. Review its mineral amounts, botanical blend and package prices before deciding whether to order.",
+  "highlights": [
+    "840 mg proprietary blend",
+    "30 servings per bottle",
+    "Compare 1, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current T20 offer",
+  "reviewUrl": "topics/wellness/nutrition/t20.html",
+  "bookingUrl": "https://www.saveyouralpha.com/DG/dgt20.php#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/t20-bottle.png",
+  "imageAlt": "T20 bottle",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+},
+{
   "id": 10996,
   "topic": "wellness",
   "subtopic": "nutrition",
