@@ -1,0 +1,20 @@
+{
+  "seroburn": {
+    "marketplaceId": 50802,
+    "url": "https://seroburn.com/d/#aff=gabrielhenriquep123f97e",
+    "checkoutVerified": false,
+    "status": "Digistore24 partnership accepted. Promotional link copied from the account. Checkout could not be verified."
+  },
+  "t20": {
+    "marketplaceId": 46979,
+    "url": "https://www.saveyouralpha.com/DG/dgt20.php#aff=gabrielhenriquep123f97e",
+    "checkoutVerified": true,
+    "status": "Digistore24 partnership accepted. Promotional link copied from the account and affiliate ID observed at checkout."
+  },
+  "oxydental": {
+    "marketplaceId": 55298,
+    "url": "https://oxydental24.com/text.php#aff=gabrielhenriquep123f97e",
+    "checkoutVerified": true,
+    "status": "Digistore24 partnership accepted. Promotional link copied from the account and affiliate ID observed at checkout."
+  }
+}

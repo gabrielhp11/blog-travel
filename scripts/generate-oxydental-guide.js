@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const file = 'topics/wellness/nutrition/oxydental.html';
 const title = 'OxyDental Pro: Ingredients, Prices and Safety Guide';
 const lead = 'OxyDental Pro is a chewable dietary supplement marketed for oral wellness. Review its mineral amounts, proprietary blend and package prices before deciding whether to order.';
-const offer = 'https://oxydental24.com/text.php#aff=gabrielhenriquep123f97e';
+const offer = require('../content/verified-digistore-offers.json').oxydental.url;
 const cta = `<a class="btn btn-primary" href="${offer}" target="_blank" rel="sponsored nofollow noopener">View current OxyDental Pro offer <span aria-hidden="true">↗</span></a>`;
 const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} | PokiSky</title><meta name="description" content="Explore the OxyDental Pro tablet label, 120 mg proprietary blend, safety warnings and bundle costs before ordering."><meta name="dateModified" content="2026-11-23">

@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const file = 'topics/wellness/nutrition/seroburn.html';
 const title = 'SeroBurn: Ingredients, Prices and Safety Guide';
 const lead = 'SeroBurn is a morning capsule supplement marketed for weight management. Review its vitamin and mineral amounts, proprietary blend and package costs before deciding whether to order.';
-const offer = 'https://seroburn.com/d/#aff=gabrielhenriquep123f97e';
+const offer = require('../content/verified-digistore-offers.json').seroburn.url;
 const cta = `<a class="btn btn-primary" href="${offer}" target="_blank" rel="sponsored nofollow noopener">View current SeroBurn offer <span aria-hidden="true">↗</span></a>`;
 const nutrients = [['Vitamin A','900 mcg'],['Vitamin C','125 mg'],['Vitamin E','15 mg'],['Niacin','18 mg'],['Vitamin B6','3 mg'],['Folate','600 mcg'],['Vitamin B12','24 mcg'],['Vitamin B5','5 mg'],['Calcium','130 mg'],['Magnesium','42 mg'],['Selenium','55 mcg'],['Chromium','35 mcg'],['AM proprietary blend','843.5 mg']];
 const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

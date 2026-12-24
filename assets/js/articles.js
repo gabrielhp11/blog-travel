@@ -906,10 +906,10 @@ const blogArticles = [
   "imageAlt": "SeroBurn AM bottles",
   "imageType": "official",
   "linkType": "affiliate",
-  "network": "Custom",
+  "network": "Digistore24",
   "isDirectAffiliate": true,
   "featured": false,
-  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+  "affiliateStatus": "Digistore24 partnership accepted. Promotional link copied from the account. Checkout could not be verified."
 },
 {
   "id": 10997,
@@ -934,10 +934,10 @@ const blogArticles = [
   "imageAlt": "T20 bottle",
   "imageType": "official",
   "linkType": "affiliate",
-  "network": "Custom",
+  "network": "Digistore24",
   "isDirectAffiliate": true,
   "featured": false,
-  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+  "affiliateStatus": "Digistore24 partnership accepted. Promotional link copied from the account and affiliate ID observed at checkout."
 },
 {
   "id": 10996,
@@ -962,10 +962,10 @@ const blogArticles = [
   "imageAlt": "OxyDental Pro bottle",
   "imageType": "official",
   "linkType": "affiliate",
-  "network": "Custom",
+  "network": "Digistore24",
   "isDirectAffiliate": true,
   "featured": false,
-  "affiliateStatus": "User-provided affiliate URL; account status not independently verified."
+  "affiliateStatus": "Digistore24 partnership accepted. Promotional link copied from the account and affiliate ID observed at checkout."
 },
 {
   "id": 10995,

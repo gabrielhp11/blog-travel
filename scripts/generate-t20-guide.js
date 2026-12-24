@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const file = 'topics/wellness/nutrition/t20.html';
 const title = 'T20: Ingredients, Prices and Safety Guide';
 const lead = 'T20 is a two-capsule serving dietary supplement marketed for men’s wellness. Review its mineral amounts, botanical blend and package prices before deciding whether to order.';
-const offer = 'https://www.saveyouralpha.com/DG/dgt20.php#aff=gabrielhenriquep123f97e';
+const offer = require('../content/verified-digistore-offers.json').t20.url;
 const cta = `<a class="btn btn-primary" href="${offer}" target="_blank" rel="sponsored nofollow noopener">View current T20 offer <span aria-hidden="true">↗</span></a>`;
 const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} | PokiSky</title><meta name="description" content="Compare T20’s 840 mg botanical blend, mineral amounts, package prices and safety considerations before ordering."><meta name="dateModified" content="2026-11-23">
