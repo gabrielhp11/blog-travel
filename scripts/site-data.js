@@ -34,17 +34,7 @@ const isEuropeanGuide = article => /europe|germany|austria|united kingdom|\buk\b
 const isUkIrelandGuide = article => /united kingdom|\buk\b|ireland/i.test(article.market || '');
 
 // The supplement directory can follow the Instagram topics independently of article URLs.
-const wellnessTopicOverrides = new Map([
-  ['elixolve-sleep-strips', 'sleep'],
-  ['gluconite', 'sleep'],
-  ['gluconite-vs-elixolve-sleep-strips', 'sleep'],
-  ['curcumitol-q', 'joint-health'],
-  ['advanced-amino-formula', 'nutrition'],
-  ['collagen', 'collagen'],
-  ['yara-hair-vitamins', 'hair'],
-  ['vigorsana', 'mens-health'],
-  ['ketosana', 'metabolic-health']
-]);
+const {wellnessOverrides: wellnessTopicOverrides} = require('../lib/regional-topics');
 
 const hubs = [
   {key: 'travel', file: 'guides/travel.html', title: 'Travel planning: eSIMs, transport and experiences', label: 'Travel', description: 'Compare travel eSIMs, transport booking tools, guided experiences and travel-learning guides. Check coverage, ticket conditions and total trip costs.', topics: ['travel'], groups: [

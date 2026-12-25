@@ -1,0 +1,20 @@
+.regional-tools { margin: 24px 0; }
+.regional-search { max-width: 680px; }
+.regional-search label { display: block; font-weight: 700; margin-bottom: 8px; }
+.regional-search-row { display: flex; gap: 10px; align-items: stretch; }
+.regional-search input { min-width: 0; flex: 1; padding: 12px 15px; border: 1px solid var(--line, #c5cec0); border-radius: 12px; background: var(--surface, #fff); color: var(--text, #20372b); font: inherit; }
+.regional-search button { border: 1px solid var(--line, #c5cec0); border-radius: 12px; padding: 10px 14px; background: var(--surface, #fff); color: var(--accent-dark, #28573e); font: inherit; font-weight: 700; cursor: pointer; }
+.regional-search input:focus-visible, .regional-search button:focus-visible { outline: 3px solid var(--accent-dark, #28573e); outline-offset: 2px; }
+.regional-count { color: var(--muted, #59665d); font-size: .9rem; margin: 10px 0 0; }
+.regional-topics { margin: 24px 0 34px; }
+.regional-group { margin: 32px 0 42px; }
+.regional-group .supplement-topic-heading { margin-bottom: 16px; }
+.regional-group .supplement-topic-heading h2 { scroll-margin-top: 24px; }
+.regional-group .feature-body h3 { margin: 0 0 9px; font-size: 1.1rem; line-height: 1.3; overflow-wrap: anywhere; }
+.regional-search[hidden], .regional-group[hidden], .regional-group .feature-guide[hidden], .regional-topics a[hidden], [data-search-empty][hidden] { display: none !important; }
+@media (max-width: 520px) {
+  .regional-search-row { flex-wrap: wrap; }
+  .regional-search input { flex-basis: 100%; }
+  .regional-search button { padding: 8px 12px; }
+  .regional-topics .supplement-topic-links { grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); }
+}
