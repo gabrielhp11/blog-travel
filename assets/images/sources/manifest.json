@@ -3676,5 +3676,44 @@
     "bytes": 78097,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://elasticfunnels-cdn.b-cdn.net/74/assets/media/neurofortis_3_thumb.webp",
+    "usedBy": [
+      "topics/wellness/brain-health/neurofortis-pro.html"
+    ],
+    "path": "/assets/images/sources/neurofortis-three.webp",
+    "width": 400,
+    "height": 328,
+    "sha256": "043ea191642f87287c5282e72b6466d301340d16f34397e980b066867b5b86e9",
+    "bytes": 14806,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://elasticfunnels-cdn.b-cdn.net/74/assets/media/neurofortispro-label.webp",
+    "usedBy": [
+      "topics/wellness/brain-health/neurofortis-pro.html"
+    ],
+    "path": "/assets/images/sources/neurofortis-label.webp",
+    "width": 1600,
+    "height": 638,
+    "sha256": "13e703ace260baa34b828eda5a0a7ac7c3b7041e6f398ef27fc06a965615de87",
+    "bytes": 153392,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://storage.googleapis.com/elasticfunnels/74/media/neurofortis_1_thumb.png",
+    "usedBy": [
+      "topics/wellness/brain-health/neurofortis-pro.html"
+    ],
+    "path": "/assets/images/sources/neurofortis-one.png",
+    "width": 400,
+    "height": 328,
+    "sha256": "16bb6a9f16d367c0600d5d820933dbaae1c4eb52e2a3261e3172f8eaf1f34c30",
+    "bytes": 56569,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]

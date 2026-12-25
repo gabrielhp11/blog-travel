@@ -1,0 +1,22 @@
+.page-neurofortis {--bg:#f0f3fc;--ink:#203c36;--muted:#50675e;--accent:#334da1;--accent-soft:#f2e5c9;--gold:#80612f;--line:rgba(37,83,65,.19)}
+.page-neurofortis .topbar {background:var(--bg)}
+.page-neurofortis .product-card,.page-neurofortis .source-figure,.page-neurofortis .cost-tool {background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0}
+.page-neurofortis .product-card img {width:100%;height:auto;display:block}
+.page-neurofortis figcaption {padding:12px 16px;color:var(--muted);font-size:.82rem}
+.page-neurofortis .label-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:center}
+.page-neurofortis .source-figure img,.page-neurofortis .card img {display:block;width:100%;height:auto}
+.page-neurofortis .card img {border-radius:12px}
+.page-neurofortis .pack-price {font-size:2rem;color:var(--accent);font-weight:700}
+.page-neurofortis .cost-tool {margin:24px 0;padding:20px}
+.page-neurofortis .cost-tool select {font:inherit;color:var(--ink);padding:8px;border-radius:8px}
+.page-neurofortis #faq details {padding:16px 0;border-bottom:1px solid var(--line)}
+.page-neurofortis #faq summary {cursor:pointer;font-weight:700}
+.page-neurofortis :focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:760px) {
+  .page-neurofortis .label-grid {grid-template-columns:1fr}
+  .page-neurofortis .nav {flex-wrap:wrap;gap:10px;padding-block:10px}
+  .page-neurofortis .nav-links {gap:12px;font-size:.85rem}
+}
+.page-neurofortis .pack-card img {height:180px;width:100%;object-fit:contain;margin-bottom:12px}
+
+.page-neurofortis #packs .card img {height:170px;object-fit:contain;background:#090909;margin-bottom:12px}

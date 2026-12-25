@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 11011,
+  "topic": "wellness",
+  "subtopic": "brain-health",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Cognitive wellness",
+  "audience": "Adults comparing cognitive wellness supplements",
+  "title": "Neuro Fortis PRO: Ingredients, Prices and Safety Guide",
+  "summary": "Neuro Fortis PRO is a capsule supplement marketed for cognitive wellness. Review its published label, blend details and package prices before deciding whether to order.",
+  "highlights": [
+    "661 mg proprietary blend on seller label",
+    "30 servings per bottle",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current Neuro Fortis PRO offer",
+  "reviewUrl": "topics/wellness/brain-health/neurofortis-pro.html",
+  "bookingUrl": "https://getneurofortis.com/#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/neurofortis-three.webp",
+  "imageAlt": "Neuro Fortis PRO seller artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; seller label and offer reviewed."
+},
+{
   "id": 11000,
   "topic": "wellness",
   "subtopic": "mens-health",

@@ -1463,6 +1463,16 @@
       "source": "/vigosurge.html",
       "destination": "/topics/wellness/mens-health/vigosurge",
       "permanent": true
+    },
+    {
+      "source": "/neurofortis-pro",
+      "destination": "/topics/wellness/brain-health/neurofortis-pro",
+      "permanent": true
+    },
+    {
+      "source": "/neurofortis-pro.html",
+      "destination": "/topics/wellness/brain-health/neurofortis-pro",
+      "permanent": true
     }
   ],
   "headers": [
