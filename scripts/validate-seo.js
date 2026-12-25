@@ -1,8 +1,9 @@
 const fs = require('node:fs');
 const cheerio = require('cheerio');
 const {siteUrl, guides, hubs, cleanPath, indexable, guidesFor, extractFaqs, planningPages} = require('./site-data');
+const {regions} = require('./regional-home');
 
-const files = ['index.html', 'affiliate-disclosure.html', ...hubs.map(hub => hub.file), ...planningPages.map(page => page.file), ...guides.map(guide => guide.reviewUrl)];
+const files = ['index.html', 'affiliate-disclosure.html', ...regions.map(region => 'regions/' + region.slug + '.html'), ...hubs.map(hub => hub.file), ...planningPages.map(page => page.file), ...guides.map(guide => guide.reviewUrl)];
 const errors = [];
 const titles = new Set();
 const descriptions = new Set();

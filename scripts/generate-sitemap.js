@@ -1,8 +1,9 @@
 const fs = require('node:fs');
 const cheerio = require('cheerio');
 const {siteUrl, guides, hubs, cleanPath, indexable, planningPages} = require('./site-data');
+const {regions} = require('./regional-home');
 
-const published = ['index.html', 'affiliate-disclosure.html', ...hubs.map(hub => hub.file), ...planningPages.map(page => page.file), ...guides.map(guide => guide.reviewUrl)];
+const published = ['index.html', 'affiliate-disclosure.html', ...regions.map(region => 'regions/' + region.slug + '.html'), ...hubs.map(hub => hub.file), ...planningPages.map(page => page.file), ...guides.map(guide => guide.reviewUrl)];
 const entries = published.filter(indexable).map(file => {
   const $ = cheerio.load(fs.readFileSync(file, 'utf8'));
   const expected = siteUrl + cleanPath(file);
