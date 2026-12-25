@@ -3559,5 +3559,57 @@
     "bytes": 39196,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://media.atomicatmedia.net/u/S20TyLZDhgaIIdJd9zsifN1Cyi12/Pictures/share/pageUrEqpUK/RllsqN2034703.png?quality=78",
+    "usedBy": [
+      "topics/wellness/nutrition/manjuba-caps.html"
+    ],
+    "path": "/assets/images/sources/manjuba-0.png",
+    "width": 932,
+    "height": 932,
+    "sha256": "0ecc0a3fbed656d074ea674ae280af5b2266dc1993c5dff06bd03fb81b5b67e6",
+    "bytes": 457038,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://media.atomicatmedia.net/u/S20TyLZDhgaIIdJd9zsifN1Cyi12/Pictures/share/pageUrEqpUK/dzglzo2034703.png?quality=71",
+    "usedBy": [
+      "topics/wellness/nutrition/manjuba-caps.html"
+    ],
+    "path": "/assets/images/sources/manjuba-2.png",
+    "width": 932,
+    "height": 932,
+    "sha256": "3890c6290c989c1110d1f9753a87c678c3c884e10377dcf4a85e8c40d9f30fc5",
+    "bytes": 519516,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://media.atomicatmedia.net/u/S20TyLZDhgaIIdJd9zsifN1Cyi12/Pictures/share/pageUrEqpUK/dnQXNH2034703.png?quality=82",
+    "usedBy": [
+      "topics/wellness/nutrition/manjuba-caps.html"
+    ],
+    "path": "/assets/images/sources/manjuba-4.png",
+    "width": 932,
+    "height": 932,
+    "sha256": "2c9211e2b5ec2040f9187fd1de6dc90ec62ae03cdb53e9fd9d0b965e382ab9de",
+    "bytes": 480351,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://media.atomicatmedia.net/u/S20TyLZDhgaIIdJd9zsifN1Cyi12/Pictures/eLGdJk5229794.png",
+    "usedBy": [
+      "topics/wellness/nutrition/manjuba-caps.html"
+    ],
+    "path": "/assets/images/sources/manjuba-extra0.png",
+    "width": 977,
+    "height": 358,
+    "sha256": "76468d25639b7cad8a9a8df15974b090922f080cebe949bb7a691b195e39d1da",
+    "bytes": 103882,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]

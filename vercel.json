@@ -1443,6 +1443,16 @@
       "source": "/seroburn.html",
       "destination": "/topics/wellness/nutrition/seroburn",
       "permanent": true
+    },
+    {
+      "source": "/manjuba-caps",
+      "destination": "/topics/wellness/nutrition/manjuba-caps",
+      "permanent": true
+    },
+    {
+      "source": "/manjuba-caps.html",
+      "destination": "/topics/wellness/nutrition/manjuba-caps",
+      "permanent": true
     }
   ],
   "headers": [

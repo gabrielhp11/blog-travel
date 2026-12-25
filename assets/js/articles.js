@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 10999,
+  "topic": "wellness",
+  "subtopic": "nutrition",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Men’s wellness",
+  "audience": "Adults comparing botanical supplements",
+  "title": "Manjuba Caps: Ingredients, Prices and Safety Guide",
+  "summary": "Manjuba Caps is a two-capsule daily dietary supplement marketed for men’s vitality. Review its nine listed ingredients, safety considerations and package prices before deciding whether to order.",
+  "highlights": [
+    "Nine listed active ingredients",
+    "60 capsules per bottle",
+    "Compare 2, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current Manjuba Caps offer",
+  "reviewUrl": "topics/wellness/nutrition/manjuba-caps.html",
+  "bookingUrl": "https://www.checkout-ds24.com/redir/685230/gabrielhenriquep123f97e/",
+  "imageUrl": "assets/images/sources/manjuba-2.png",
+  "imageAlt": "Manjuba Caps three-bottle artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Digistore24",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided Digistore24 redirect; resolved to Manjuba Caps on 23 November 2026."
+},
+{
   "id": 10998,
   "topic": "wellness",
   "subtopic": "nutrition",

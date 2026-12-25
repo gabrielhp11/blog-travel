@@ -836,3 +836,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [T20: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/t20) · en-US · User-provided affiliate link; seller label and offer reviewed 23 November 2026.
 
 - [SeroBurn: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/seroburn) · en-US · User-provided affiliate link; label and prices from a third-party review.
+
+- [Manjuba Caps: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/manjuba-caps) · en-US · Digistore24 offer 685230; seller label and prices reviewed 23 November 2026.
