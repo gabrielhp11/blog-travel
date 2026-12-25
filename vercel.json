@@ -3,40 +3,19 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "US"
-        }
-      ],
-      "destination": "/regions/us",
-      "permanent": false
+      "source": "/regions/uk",
+      "destination": "/regions/europe",
+      "permanent": true
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "GB"
-        }
-      ],
-      "destination": "/regions/uk",
-      "permanent": false
+      "source": "/regions/de",
+      "destination": "/regions/europe",
+      "permanent": true
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "DE"
-        }
-      ],
-      "destination": "/regions/de",
-      "permanent": false
+      "source": "/regions/fr",
+      "destination": "/regions/europe",
+      "permanent": true
     },
     {
       "source": "/",
@@ -48,18 +27,6 @@
         }
       ],
       "destination": "/regions/br",
-      "permanent": false
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "FR"
-        }
-      ],
-      "destination": "/regions/fr",
       "permanent": false
     },
     {
@@ -1505,7 +1472,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/regions/international"
+      "destination": "/api/home"
     }
   ]
 }

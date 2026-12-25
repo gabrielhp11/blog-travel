@@ -1,43 +1,58 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const vm = require('node:vm');
-const {regions, selectGuides, page} = require('./regional-home');
-
-const articles = vm.runInNewContext(fs.readFileSync('assets/js/articles.js', 'utf8') + '\nblogArticles');
+const {groupFor, languageFor, select, render} = require('../lib/regional-page');
+const {records} = require('../lib/market-availability');
+const catalog = require('../lib/regional-catalog.json');
+const home = require('../api/home');
 const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
 
-test('home redirects are temporary, country-specific, and leave other paths alone', () => {
-  for (const region of regions) {
-    const rule = config.redirects.find(r => r.source === '/' && r.has?.some(h => h.type === 'header' && h.key === 'x-vercel-ip-country' && h.value === region.code));
-    assert.ok(rule, region.code);
-    assert.equal(rule.destination, '/regions/' + region.slug);
-    assert.equal(rule.permanent, false);
-  }
-  assert.ok(config.rewrites.some(r => r.source === '/' && r.destination === '/regions/international'));
+test('Europe uses one group, with separate US and Brazil markets', () => {
+  for (const c of ['GB','IE','DE','FR','ES','PT','CH','NO','PL']) assert.equal(groupFor(c), 'europe');
+  assert.equal(groupFor('US'), 'us');
+  assert.equal(groupFor('BR'), 'br');
+  assert.equal(groupFor(''), 'international');
+  assert.ok(config.rewrites.some(r => r.source === '/' && r.destination === '/api/home'));
+  for (const slug of ['uk','de','fr']) assert.ok(config.redirects.some(r => r.source === '/regions/' + slug && r.destination === '/regions/europe'));
 });
 
-test('regional pages contain only matching market and language guides', () => {
-  for (const region of regions) {
-    const selected = selectGuides(articles, region);
-    assert.ok(selected.length, region.code + ' needs guides');
-    const html = page(region, articles);
-    assert.equal(fs.readFileSync('regions/' + region.slug + '.html', 'utf8'), html, 'Regenerate ' + region.slug);
-    assert.ok(html.includes('<html lang="' + region.lang + '">'));
-    for (const article of selected) {
-      assert.ok(region.match.test(article.market));
-      assert.ok(article.locale === region.lang || (article.locale === 'en' && region.lang.startsWith('en-')));
-      assert.ok(fs.existsSync(article.reviewUrl), article.reviewUrl);
-      const image = html.includes('src="/' + article.imageUrl + '"');
-      if (image) assert.ok(fs.existsSync(article.imageUrl), article.imageUrl);
-    }
+test('cross-market offers use documented destinations only', () => {
+  const us = select(catalog, 'us', 'US');
+  const gb = select(catalog, 'europe', 'GB');
+  const de = select(catalog, 'europe', 'DE');
+  const has = (list, slug) => list.some(x => x.href.endsWith('/' + slug));
+  assert.ok(has(us, 'advanced-joint-support') && has(gb, 'advanced-joint-support'));
+  assert.ok(!has(de, 'advanced-joint-support'));
+  assert.ok(has(de, 'herosana-caliber') && !has(us, 'herosana-caliber'));
+  assert.ok(has(us, 'selfplus-age-plus') && !has(gb, 'selfplus-age-plus'));
+  assert.ok(has(us, 'nervogen-pro-v2') && has(gb, 'nervogen-pro-v2'));
+  for (const item of catalog.filter(x => !x.countries.includes('BR'))) {
+    const slug = item.href.split('/').pop();
+    assert.ok(records[slug] && item.source.startsWith('https://'), slug);
   }
 });
 
-test('unknown markets never receive a product selection', () => {
-  const html = page(null, articles);
-  assert.ok(!html.includes('class="feature-guide"'));
-  assert.equal(fs.readFileSync('regions/international.html', 'utf8'), html);
-  const unknown = [{locale:'en-US', market:'Brazil rejected; United States buying context', reviewUrl:'topics/wellness/test.html'}];
-  assert.equal(selectGuides(unknown, regions[0]).length, 0);
+test('language preferences and missing coverage are handled', () => {
+  assert.equal(languageFor('fr-FR,fr;q=0.9,en;q=0.8', 'BE'), 'fr');
+  assert.equal(languageFor('de-DE,de;q=0.9,en;q=0.8', 'DE'), 'de');
+  assert.equal(languageFor('fr-FR', 'US'), 'en');
+  assert.deepEqual(select(catalog, 'international', ''), []);
+  assert.equal(fs.readFileSync('regions/europe.html','utf8'), render(catalog, 'europe'));
+});
+
+test('home responses are country-specific and never cached', () => {
+  function request(country, lang) {
+    const headers = {};
+    let body;
+    home({method:'GET',headers:{'x-vercel-ip-country':country,'accept-language':lang}}, {
+      setHeader:(k,v) => {headers[k] = v;}, end:v => {body = v;}
+    });
+    return {headers, body};
+  }
+  const us = request('US','en');
+  const de = request('DE','de');
+  assert.equal(us.headers['Cache-Control'], 'private, no-store');
+  assert.match(us.body, /selfplus-age-plus/);
+  assert.doesNotMatch(de.body, /selfplus-age-plus/);
+  assert.match(de.body, /Kaufratgeber für Europa/);
 });
