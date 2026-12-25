@@ -1453,6 +1453,16 @@
       "source": "/manjuba-caps.html",
       "destination": "/topics/wellness/nutrition/manjuba-caps",
       "permanent": true
+    },
+    {
+      "source": "/vigosurge",
+      "destination": "/topics/wellness/mens-health/vigosurge",
+      "permanent": true
+    },
+    {
+      "source": "/vigosurge.html",
+      "destination": "/topics/wellness/mens-health/vigosurge",
+      "permanent": true
     }
   ],
   "headers": [

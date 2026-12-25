@@ -838,3 +838,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [SeroBurn: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/seroburn) · en-US · User-provided affiliate link; label and prices from a third-party review.
 
 - [Manjuba Caps: Ingredients, Prices and Safety Guide](/topics/wellness/nutrition/manjuba-caps) · en-US · Digistore24 offer 685230; seller label and prices reviewed 23 November 2026.
+
+- [VigoSurge: Ingredients, Prices and Safety Guide](/topics/wellness/mens-health/vigosurge) · en-US · User-provided affiliate link; seller offer and reproduced label reviewed 23 November 2026.

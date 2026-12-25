@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 11000,
+  "topic": "wellness",
+  "subtopic": "mens-health",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Men’s wellness",
+  "audience": "Adults comparing botanical supplements",
+  "title": "VigoSurge: Ingredients, Prices and Safety Guide",
+  "summary": "VigoSurge is a two-capsule serving dietary supplement marketed for men’s vitality. Review its 14 listed ingredients, safety considerations and package prices before deciding whether to order.",
+  "highlights": [
+    "14 listed ingredients",
+    "30 servings per bottle",
+    "Compare 1, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current VigoSurge offer",
+  "reviewUrl": "topics/wellness/mens-health/vigosurge.html",
+  "bookingUrl": "https://getvigosurge.cc/vs-discovery#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/vigosurge-bottle.webp",
+  "imageAlt": "VigoSurge bottle artwork",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; seller offer and reproduced label reviewed."
+},
+{
   "id": 10999,
   "topic": "wellness",
   "subtopic": "nutrition",

@@ -3611,5 +3611,70 @@
     "bytes": 103882,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://savermap.com/wp-content/uploads/2026/11/vigosurge-bottle.webp",
+    "usedBy": [
+      "topics/wellness/mens-health/vigosurge.html"
+    ],
+    "path": "/assets/images/sources/vigosurge-bottle.webp",
+    "width": 490,
+    "height": 555,
+    "sha256": "83731085f2b5083de9c7fa6f8c0be6cd3e880fa6304ca06d6e57907506e58aa9",
+    "bytes": 22974,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://savermap.com/wp-content/uploads/2026/11/vigosurge-label.webp",
+    "usedBy": [
+      "topics/wellness/mens-health/vigosurge.html"
+    ],
+    "path": "/assets/images/sources/vigosurge-label.webp",
+    "width": 812,
+    "height": 1152,
+    "sha256": "f6c494fe7c3f965910738c6d299d9b0afc7f8464e8adce11a6dbbc5961ad29eb",
+    "bytes": 103510,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getvigosurge.cc/includes/img/fe-box-1.png",
+    "usedBy": [
+      "topics/wellness/mens-health/vigosurge.html"
+    ],
+    "path": "/assets/images/sources/vigosurge-one.png",
+    "width": 264,
+    "height": 259,
+    "sha256": "cfa03383e97be7239e6887c43ddd2055dd90f5ce24c4a6316bb056d155f9ab53",
+    "bytes": 42099,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getvigosurge.cc/includes/img/fe-box-3.png",
+    "usedBy": [
+      "topics/wellness/mens-health/vigosurge.html"
+    ],
+    "path": "/assets/images/sources/vigosurge-three.png",
+    "width": 264,
+    "height": 259,
+    "sha256": "c3f54f960f08efcfd21f0b60fe9a1df0c55c1e2098af8ced692ad9e551bd5628",
+    "bytes": 63556,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getvigosurge.cc/includes/img/fe-box-6.png",
+    "usedBy": [
+      "topics/wellness/mens-health/vigosurge.html"
+    ],
+    "path": "/assets/images/sources/vigosurge-six.png",
+    "width": 264,
+    "height": 259,
+    "sha256": "370acb1a76c27b36386e598c37e937957a733eab2a80f3ca550596e7157291f2",
+    "bytes": 78097,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]
