@@ -1483,6 +1483,16 @@
       "source": "/stud-performance.html",
       "destination": "/topics/wellness/mens-health/stud-performance",
       "permanent": true
+    },
+    {
+      "source": "/neurozoom",
+      "destination": "/topics/wellness/brain-health/neurozoom",
+      "permanent": true
+    },
+    {
+      "source": "/neurozoom.html",
+      "destination": "/topics/wellness/brain-health/neurozoom",
+      "permanent": true
     }
   ],
   "headers": [

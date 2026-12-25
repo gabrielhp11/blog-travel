@@ -3741,5 +3741,58 @@
     "bytes": 68438,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getneurozoom.cc/branding/assets/images/nzm11-1072x1407.webp",
+    "usedBy": [
+      "topics/wellness/brain-health/neurozoom.html"
+    ],
+    "path": "/assets/images/sources/neurozoom-bottle.webp",
+    "width": 1072,
+    "height": 1407,
+    "sha256": "0b703a71fb2889c92fba1f9fc4d495c6007de094a7467b5fcb5840dd543a31ac",
+    "bytes": 1100342,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getneurozoom.cc/branding/assets/images/selenium.webp",
+    "usedBy": [
+      "topics/wellness/brain-health/neurozoom.html"
+    ],
+    "path": "/assets/images/sources/neurozoom-selenium.webp",
+    "width": 200,
+    "height": 200,
+    "sha256": "9f3542044ce8adfd4d409deb1ee1642ce0fa341dfe52fc9e3f34a616bb407d9d",
+    "bytes": 40478,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://getneurozoom.cc/branding/assets/images/green_tea.webp",
+    "usedBy": [
+      "topics/wellness/brain-health/neurozoom.html"
+    ],
+    "path": "/assets/images/sources/neurozoom-tea.webp",
+    "width": 200,
+    "height": 200,
+    "sha256": "4473c6384f435b297a6bcb16f3e2eaddc1024420ef591eb67650b53ed03dc634",
+    "bytes": 54478,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://assets.ctfassets.net/psmhuxrqomif/2ZQuvQPc5YPkQGKfqe4e2N/ce1d7d6ec908a81e20fe38f9bffe5991/neurozoom-ingredients-list.pdf",
+    "usedBy": [
+      "topics/wellness/brain-health/neurozoom.html"
+    ],
+    "path": "/assets/images/sources/neurozoom-label.png",
+    "width": 1690,
+    "height": 855,
+    "sha256": "76a0dbdc173e521d421b37dfb01da60610020c8a59da7a9e1b731050b2da54fa",
+    "bytes": 938450,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached",
+    "note": "Cropped label illustration from PDF page 4"
   }
 ]

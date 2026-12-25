@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 11013,
+  "topic": "wellness",
+  "subtopic": "brain-health",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Cognitive wellness",
+  "audience": "Adults comparing cognitive wellness supplements",
+  "title": "NeuroZoom: Ingredients, Prices and Safety Guide",
+  "summary": "NeuroZoom is a capsule supplement marketed for memory and concentration. Review the published label, blend discrepancies and package prices before deciding whether to order.",
+  "highlights": [
+    "692 mg blend on published PDF label",
+    "30 servings per bottle",
+    "Compare 1, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current NeuroZoom offer",
+  "reviewUrl": "topics/wellness/brain-health/neurozoom.html",
+  "bookingUrl": "https://getneurozoom.cc/welcome#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/neurozoom-bottle.webp",
+  "imageAlt": "NeuroZoom Advanced Formula bottle",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; seller offer and published PDF label reviewed."
+},
+{
   "id": 11012,
   "topic": "wellness",
   "subtopic": "mens-health",
