@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="title desc">
+  <title id="title">Stud label serving guide</title>
+  <desc id="desc">Two capsules per serving, 30 servings per bottle, with a 600 milligram combined blend.</desc>
+  <rect width="800" height="360" rx="24" fill="#f4eee6"/>
+  <text x="36" y="54" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#493525">Reading the serving label</text>
+  <g fill="#fff" stroke="#c9b29a" stroke-width="2">
+    <rect x="36" y="84" width="226" height="228" rx="16"/>
+    <rect x="286" y="84" width="226" height="228" rx="16"/>
+    <rect x="536" y="84" width="228" height="228" rx="16"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#634b36" text-anchor="middle">
+    <text x="149" y="174" font-size="42" font-weight="700">2</text><text x="149" y="214" font-size="20">capsules</text><text x="149" y="243" font-size="17">per serving</text>
+    <text x="399" y="174" font-size="42" font-weight="700">30</text><text x="399" y="214" font-size="20">servings</text><text x="399" y="243" font-size="17">per bottle</text>
+    <text x="650" y="174" font-size="38" font-weight="700">600 mg</text><text x="650" y="214" font-size="20">combined blend</text><text x="650" y="243" font-size="17">per serving</text>
+  </g>
+  <text x="36" y="340" font-family="Arial,sans-serif" font-size="14" fill="#634b36">PokiSky editorial illustration · published label</text>
+</svg>

@@ -842,3 +842,5 @@ See [source review, account status and validation](digistore-2026-11-05/DELIVERY
 - [VigoSurge: Ingredients, Prices and Safety Guide](/topics/wellness/mens-health/vigosurge) · en-US · User-provided affiliate link; seller offer and reproduced label reviewed 23 November 2026.
 
 - [Neuro Fortis PRO: Ingredients, Prices and Safety Guide](/topics/wellness/brain-health/neurofortis-pro) · en-US · Seller label and offer reviewed 23 November 2026.
+
+- [Stud Performance: Ingredients, Prices and Safety Guide](/topics/wellness/mens-health/stud-performance) · en-US · Seller offer indexed; label and terms reviewed via secondary source.

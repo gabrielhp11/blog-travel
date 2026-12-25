@@ -884,6 +884,34 @@ const blogArticles = [
 },
 // digistore-20261031:end
 {
+  "id": 11012,
+  "topic": "wellness",
+  "subtopic": "mens-health",
+  "locale": "en-US",
+  "market": "US offer; confirm delivery at checkout",
+  "category": "Men’s wellness",
+  "audience": "Adults comparing intimate wellness supplements",
+  "title": "Stud Performance: Ingredients, Prices and Safety Guide",
+  "summary": "Stud Performance is a capsule supplement marketed for men’s intimate wellness. Review its mineral amounts, 600 mg proprietary blend and package prices before deciding whether to order.",
+  "highlights": [
+    "600 mg proprietary blend",
+    "200 mg magnesium per serving",
+    "Compare 1, 3 and 6 bottle offers"
+  ],
+  "service": "Capsule supplement",
+  "ctaText": "View current Stud Performance offer",
+  "reviewUrl": "topics/wellness/mens-health/stud-performance.html",
+  "bookingUrl": "https://studperformance.com/d/#aff=gabrielhenriquep123f97e",
+  "imageUrl": "assets/images/sources/stud-bottles.webp",
+  "imageAlt": "Clubhouse Stud bottles",
+  "imageType": "official",
+  "linkType": "affiliate",
+  "network": "Custom",
+  "isDirectAffiliate": true,
+  "featured": false,
+  "affiliateStatus": "User-provided affiliate URL; current checkout could not be verified directly."
+},
+{
   "id": 11011,
   "topic": "wellness",
   "subtopic": "brain-health",

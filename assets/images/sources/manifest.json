@@ -3715,5 +3715,31 @@
     "bytes": 56569,
     "retrievedAt": "2026-11-23T00:00:00Z",
     "status": "cached"
+  },
+  {
+    "sourceUrl": "https://savermap.com/wp-content/uploads/2026/11/clubhouse-stud-bottles.webp",
+    "usedBy": [
+      "topics/wellness/mens-health/stud-performance.html"
+    ],
+    "path": "/assets/images/sources/stud-bottles.webp",
+    "width": 760,
+    "height": 388,
+    "sha256": "8b712e2cd20e2400a1acf2763b00ee4f4563cc958051ae2d90e1d36796132fd3",
+    "bytes": 37920,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
+  },
+  {
+    "sourceUrl": "https://savermap.com/wp-content/uploads/2026/11/clubhouse-stud-label.webp",
+    "usedBy": [
+      "topics/wellness/mens-health/stud-performance.html"
+    ],
+    "path": "/assets/images/sources/stud-label.webp",
+    "width": 981,
+    "height": 900,
+    "sha256": "d289e71d3adaffec2f0420d0923444d595725d4ce9d44929450f6d312bbdea2b",
+    "bytes": 68438,
+    "retrievedAt": "2026-11-23T00:00:00Z",
+    "status": "cached"
   }
 ]
